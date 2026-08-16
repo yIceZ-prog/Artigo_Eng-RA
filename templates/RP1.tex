@@ -1,125 +1,86 @@
 \documentclass[12pt]{article}
-
 \usepackage{sbc-template}
 \usepackage{graphicx,url}
 \usepackage[utf8]{inputenc}
 \usepackage[brazilian]{babel}
-% Package para mudar tamanho da caption
 \usepackage{caption}
-% Package para utilizar tabelas com múltiplas linhas
 \usepackage{multirow}
-% Package para posicionamento de tabela na página
 \usepackage{float}
-% Package pra identação de parágrafo após section/subsection
 \usepackage{indentfirst}
 \usepackage[hidelinks]{hyperref}
-%\usepackage[latin1]{inputenc}  
 \usepackage{xcolor}
-%\usepackage{indentfirst}
 \definecolor{corVitoria}{RGB}{0, 0, 0}
 \definecolor{matheus}{RGB}{0, 0, 0}
 \definecolor{lucasColor}{RGB}{0, 0, 0}
 \definecolor{DeiviDColor}{RGB}{0, 0, 0}
-\definecolor{FernandoColor}{RGB}{0, 0, 0} % 10, 255, 180
+\definecolor{FernandoColor}{RGB}{0, 0, 0}
 \sloppy
-% \bibliographystyle{acm}
-
 \title{Como a Metodologia Ágil Opera na Engenharia de Requisitos}
-
 \author{
-\textcolor{lucasColor}{Lucas R. Moro}\inst{1}, 
-\textcolor{matheus}{Matheus F. de Oliveira}\inst{1}, 
+\textcolor{lucasColor}{Lucas R. Moro}\inst{1},
+\textcolor{matheus}{Matheus F. de Oliveira}\inst{1},
 \textcolor{corVitoria}{Vitória P. da Silva}\inst{1},\\
-\textcolor{FernandoColor}{Fernando N. Corrêa}\inst{1}, 
+\textcolor{FernandoColor}{Fernando N. Corrêa}\inst{1},
 \textcolor{DeiviDColor}{Deivid A. Beise}\inst{1}
 }
-
 \newcommand{\emailNewLine}[1]{\\\vspace{-1.2em}\\[-2pt]\footnotesize\texttt{#1}}
-
 \address{Engenharia de Software\\
   Universidade Federal do Pampa (Unipampa)\\
   Alegrete, RS -- Brazil
   \email{\{lucasmoro, matheusfdo, quevisilva, fernandonicola, devidbeise\}}
   \emailNewLine{.aluno@unipampa.edu.br}
 }
-
 \begin{document}
-
 \maketitle
 {\color{DeiviDColor}
 \begin{abstract}
   The employability of agile requirements engineering has critical and positive points, varying depending on how it is introduced. In inadequate applications that do not align with its functionality, it presents communication challenges, while in other cases it proves effective, achieving the expected result. Based on this, this study uses the existing narrative bibliographic analysis in the area to explore techniques and real-world cases of this collaborative strategy. Under this, it was obtained that this methodology operates better in small-scale applications, having more objectivity, reducing costs, and meeting the concrete needs of the client.
 It is concluded that this method has qualities and deficiencies depending on the organization and the way it is implemented.
 \end{abstract}
-
-\begin{resumo} 
+\begin{resumo}
   A empregabilidade da engenharia de requisitos ágil detém pontos críticos e positivos variando de como é introduzida, em aplicações inadequadas que não vão de acordo com sua funcionalidade, a mesma apresenta desafios comunicativos, já em outros casos ela se faz eficaz obtendo o resultado esperado. Com base nisso este estudo utiliza da análise bibliográfica narrativa existente na área para explorar técnicas e casos reais desta estratégia colaborativa. Sob isto obteve-se resultados de que esta metodologia opera melhor em aplicações de curta escala, tendo mais objetividade, reduzindo custos e atendendo as necessidades concretas do cliente.
  Conclui-se que este método tem qualidades e deficiências dependendo da organização e da forma que é implementada.
-\textbf{}  
+\textbf{}
 \end{resumo}
 }
 \section{Introdução} \label{sec:introdução}
 {\color{FernandoColor}
-%Segundo \cite{Filho}, a Engenharia de Requisitos consiste no planejamento e na análise das necessidades e expectativas dos clientes, sendo uma etapa fundamental no desenvolvimento de software. A abordagem ágil, por sua vez, deriva dos modelos de \textit{agile software development}, caracterizados por processos iterativos e incrementais, nos quais são incorporados \textit{feedback} constantes dos usuários. Nesse contexto, a cada nova solicitação de funcionalidades ou ajustes nos requisitos, são realizadas iterações que permitem a evolução contínua do sistema.
-%Dessa forma, a Engenharia de Requisitos Ágil ocorre ao longo de todo o ciclo de desenvolvimento, sendo especialmente adequada em cenários nos quais os requisitos não estão completamente definidos ou sofrem frequentes mudanças. Essa característica favorece uma interação mais dinâmica entre clientes e equipe de desenvolvimento, permitindo maior adaptação às necessidades do projeto.
 Conforme postula \cite{Filho}, a Engenharia de Requisitos (ER) engloba os processos sistemáticos de elicitação, análise e especificação das necessidades e expectativas dos \textit{stakeholders}, configurando-se como uma etapa crítica para o sucesso do desenvolvimento de \textit{software}. A vertente ágil, fundamentada nos princípios do \textit{Agile Software Development}, rompe com a linearidade tradicional ao adotar processos iterativos e incrementais, onde o \textit{feedback} contínuo dos usuários é o principal vetor de validação. Nesse paradigma, a volatilidade dos requisitos não é vista como um óbice, mas como um elemento intrínseco ao fluxo de trabalho, sendo gerenciada por meio de ciclos de entrega que permitem o refinamento constante das funcionalidades.
-
 Por conseguinte, a Engenharia de Requisitos Ágil (ERA) dilui-se ao longo de todo o ciclo de vida do projeto, demonstrando-se particularmente eficaz em ambientes de alta incerteza ou requisitos emergentes. Essa abordagem prioriza a colaboração ativa entre as partes interessadas e a equipe técnica, substituindo a documentação exaustiva e antecipada por uma especificação \textit{just-in-time}, o que confere ao projeto uma capacidade superior de adaptabilidade e alinhamento com o valor de negócio esperado.
 }
-
 {\color{matheus}
-O desenvolvimento ágil de software tem se consolidado como uma abordagem amplamente adotada na Engenharia de Software, por proporcionar maior flexibilidade e rapidez na entrega de soluções, sem comprometer a qualidade. 
+O desenvolvimento ágil de software tem se consolidado como uma abordagem amplamente adotada na Engenharia de Software, por proporcionar maior flexibilidade e rapidez na entrega de soluções, sem comprometer a qualidade.
 Diferentemente dos modelos tradicionais, que seguem etapas rígidas e sequenciais, as metodologias ágeis permitem a adaptação contínua dos requisitos ao longo do processo de desenvolvimento, tornando-se mais adequadas a ambientes sujeitos a mudanças frequentes.
-
 Nesse cenário, a Engenharia de Requisitos desempenha um papel fundamental na identificação, análise, especificação e gerenciamento das necessidades do sistema. Em ambientes ágeis, essa atividade torna-se ainda mais relevante devido à constante evolução dos requisitos. Para isso, são empregadas diversas técnicas e ferramentas que auxiliam na elicitação, organização e acompanhamento dos requisitos ao longo do desenvolvimento. Entretanto, não existe uma abordagem única aplicável a todos os contextos, sendo a escolha das técnicas dependente de fatores como o tipo de projeto, o tamanho da equipe e as necessidades dos \textit{stakeholders}.
 }
-
 \par
-
 {\color{FernandoColor}
 O processo de Engenharia de Requisitos envolve etapas fundamentais para garantir a qualidade do \textit{software}, dentre as quais destacam-se a elicitação, a análise, a especificação e a validação. A elicitação consiste na identificação das necessidades dos envolvidos por meio de comunicação estruturada; a análise permite organizar e compreender os requisitos, além de identificar inconsistências; a especificação formaliza os requisitos de maneira clara; e a validação assegura que estes atendam às expectativas dos usuários \cite{SommervilleKotonya1998, Leite1994}. Em contextos ágeis, essas etapas assumem caráter contínuo e iterativo.
-
 Além dos aspectos técnicos, o contexto social também exerce influência na Engenharia de Requisitos, uma vez que segundo \cite{Goguen1994} fatores como cultura organizacional, normas sociais e comunicação entre os envolvidos impactam diretamente a definição e interpretação dos requisitos. Dessa forma, a colaboração entre analistas, desenvolvedores e clientes torna-se essencial para reduzir ambiguidades e melhorar a qualidade das especificações.
-
 Por meio de \cite{ZowguiCoulin2005} é possível compreender a utilização de técnicas de elicitação, como entrevistas, questionários, introspecção e análise de protocolos, contribui para a coleta estruturada de informações e para a adequada priorização dos requisitos. Esse processo envolve ainda a identificação das fontes de informação, a análise das partes interessadas e a validação contínua dos requisitos, caracterizando um ciclo de aprimoramento constante.
-
 Adicionalmente, a análise de aplicações práticas da Engenharia de Requisitos Ágil permite compreender como os conceitos teóricos são aplicados em contextos reais de desenvolvimento de \textit{software}, evidenciando seus benefícios e limitações \cite{Souza2017, bjarnason2011agile}. \cite{Batool, Heikkilla} discutem os principais pontos positivos, como flexibilidade e rapidez na entrega, e desafios, como a necessidade de comunicação contínua e a coordenação entre equipes.
 }
-
 \par
-
 {\color{matheus}
 Por fim, este estudo tem como objetivo analisar a Engenharia de Requisitos Ágil, abordando suas principais características, etapas, técnicas e ferramentas utilizadas no desenvolvimento de \textit{software}. Busca-se compreender suas vantagens, desafios e aplicações, bem como discutir metodologias ágeis, como \textit{Scrum} e \textit{Kanban}, além de apresentar uma análise de trabalhos relacionados, a fim de contextualizar o tema e identificar tendências e oportunidades de pesquisa na área.
 }
-
 {\color{lucasColor}
-
 \section{Fundamentação Teórica} \label{fundamentacao}
-
 \subsection{Engenharia de Software e Engenharia de Requisitos Ágeis} \label{engenharia_de_software}
-
 A Engenharia de Software é a aplicação de métodos sistemáticos e quantificáveis no desenvolvimento/manutenção de Softwares, tendo o objetivo de garantir qualidade, confiabilidade, disponibilidade e cumprimento de prazos/custos. Nesse contexto, a Engenharia de Requisitos tem o papel de identificar, analisar e documentar as necessidades do cliente inteiramente no início do projeto.
 Para adaptar-se a contextos onde há constantes mudanças de regras de negócio, podemos utilizar metodologias ágeis para que haja mais dinamismo, acompanhando e documentando as mudanças ao longo do desenvolvimento do sistema.
 }
 {\color{DeiviDColor}
-
 \par
 \textcolor{lucasColor}{A partir dessa perspectiva}, \cite{Heikkilla} fala que a engenharia de \textcolor{lucasColor}{Requisitos Ágil} visa focar na eficiência,  trabalho prático, constituindo isso por meio das metodologias ágeis como o uso das \textcolor{lucasColor}{\textit{user stories, backlog management} no contexto do \textit{Scrum}} e outras ferramentas desenvoltas, os mesmos ainda buscam definir um meio de modificação dos requisitos tradicionais, os quais trabalham sobre a organização dos requisitos de forma sistemática mas não tão aplicados a praticidade como o ágil.
 }
 \par
-
-A seguir serão apresentados pontos-chave pertinentes para o entendimento da Engenharia de Requisitos com base em [Valente 2022], requisitos de Software descrevem necessidades e condições que o sistema deve atender, servindo como base para o desenvolvimento e o alinhamento com o cliente. Os requisitos funcionais definem o que o sistema deve fazer, descrevendo suas funcionalidades e comportamentos esperados, estando relacionados às regras de negócio do produto e às necessidades do usuário. Já os requisitos não funcionais representam como o sistema deve executar uma ação, com quais restrições, disponibilidade e qualidade do serviço, podendo ter como exemplo segurança, manutenibilidade, privacidade, etc. 
-
-As histórias de usuário são documentos para escrever os requisitos através da perspectiva do usuário, para que seja de fácil entendimento pelo time de produto e engenharia. Os casos de uso, ou use cases, são documentos de especificação detalhada dos requisitos escritos pelos engenheiros, escritos na perspectiva do usuário enumerando os passos detalhadamente até atingir o objetivo ou ação requerida. 
-
+A seguir serão apresentados pontos-chave pertinentes para o entendimento da Engenharia de Requisitos com base em [Valente 2022], requisitos de Software descrevem necessidades e condições que o sistema deve atender, servindo como base para o desenvolvimento e o alinhamento com o cliente. Os requisitos funcionais definem o que o sistema deve fazer, descrevendo suas funcionalidades e comportamentos esperados, estando relacionados às regras de negócio do produto e às necessidades do usuário. Já os requisitos não funcionais representam como o sistema deve executar uma ação, com quais restrições, disponibilidade e qualidade do serviço, podendo ter como exemplo segurança, manutenibilidade, privacidade, etc.
+As histórias de usuário são documentos para escrever os requisitos através da perspectiva do usuário, para que seja de fácil entendimento pelo time de produto e engenharia. Os casos de uso, ou use cases, são documentos de especificação detalhada dos requisitos escritos pelos engenheiros, escritos na perspectiva do usuário enumerando os passos detalhadamente até atingir o objetivo ou ação requerida.
 O {\textit{backlog} de produto é uma lista priorizada de requisitos, geralmente histórias de usuário, a serem implementados pelos engenheiros, sendo comumente utilizado em métodos ágeis como {\textit{Scrum}.
-
-A elicitação de requisitos é o processo de levantamento de necessidades junto ao cliente, por meio de entrevistas, questionários, implementação de protótipos, etc. A análise de requisitos consiste em refinar, organizar e priorizar os requisitos, identificando conflitos, ambiguidade e dependências. A especificação de requisitos é a documentação formal dos requisitos funcionais de forma estruturada, contendo a descrição, restrição e regras de negócios associadas. 
-
+A elicitação de requisitos é o processo de levantamento de necessidades junto ao cliente, por meio de entrevistas, questionários, implementação de protótipos, etc. A análise de requisitos consiste em refinar, organizar e priorizar os requisitos, identificando conflitos, ambiguidade e dependências. A especificação de requisitos é a documentação formal dos requisitos funcionais de forma estruturada, contendo a descrição, restrição e regras de negócios associadas.
 Por fim, a validação de requisitos é o passo em que se alinha com o cliente para entender se o software construído atende às necessidades do mesmo, envolvendo revisões, testes e {\textit{feedbacks}.
-
 \subsection{Scrum} \label{scrum}
-
 O \textit{Scrum} é um \texitit{framework} ágil, sendo uma espécie de estrutura para valorizar a adaptação e a colaboração do time ao longo do desenvolvimento da aplicação. Neste caso, os requisitos deixam de ser definidos no início e passam a ser estabelecidos continuamente no software por meio das chamadas \textit{user stories}. A Engenharia de Requisitos Ágil aparece como uma abordagem que une práticas ágeis ao processo de definição de requisitos.
 \par
 {\color{DeiviDColor}
@@ -129,15 +90,12 @@ Nessa metodologia, o \textit{backlog} do produto e a comunicação constante com
 }
 \par
 {\color{lucasColor}Nessa estrutura, existem diferentes papéis na equipe, sendo o \textit{Product Owner} responsável por maximizar o valor do produto, gerenciando e priorizando as \textit{user stories}; \textit{Scrum Master} encarregado de facilitar os processos, conduzir as cerimônias e assegurar que as práticas do \textit{Scrum} estão sendo executadas da maneira correta; e o time de desenvolvimento, composto por engenheiros/desenvolvedores responsáveis pela criação/manutenção da aplicação.}
-
 \par
 {\color{lucasColor}
-Segundo \cite{bjarnason2011agile}, a adoção do \textit{Scrum} em projetos de grande escala proporciona benefícios como motivação da equipe com entregas menores, redução do desperdício de esforços e facilidade para remover funcionalidades em excesso. 
+Segundo \cite{bjarnason2011agile}, a adoção do \textit{Scrum} em projetos de grande escala proporciona benefícios como motivação da equipe com entregas menores, redução do desperdício de esforços e facilidade para remover funcionalidades em excesso.
 \par
 Na tabela \ref{chaos_table} podemos observar a comparação de sucesso entre métodos ágeis e o cascata, que é uma abordagem linear e sequencial de gestão de projetos, onde cada fase deve ser completamente concluída antes de iniciar a próxima, diferente do ágil onde é iterativo, incremental e flexível.
 }
-
-
 \begin{table}[!htb]
 \centering
 \caption{Tabela adaptada de \cite{Souza2017}}
@@ -146,20 +104,19 @@ Na tabela \ref{chaos_table} podemos observar a comparação de sucesso entre mé
 \hline
 \multicolumn{5}{|c|}{Ágil contra Cascata do CHAOS Report 2015}                                                                                                          \\ \hline
 \multicolumn{1}{|c|}{Tamanho}                                  & \multicolumn{1}{c|}{Método}    & \multicolumn{1}{c|}{Bem-sucedido} & \multicolumn{1}{c|}{Parcialmente bem-sucedido} & Mal-sucedido \\ \hline
-\multicolumn{1}{|c|}{\multirow{2}{*}{Todos os tamanhos}}    & \multicolumn{1}{c|}{Ágil}     & \multicolumn{1}{c|}{39\%}       & \multicolumn{1}{c|}{52\%}       & 9\%    \\ \cline{2-5} 
+\multicolumn{1}{|c|}{\multirow{2}{*}{Todos os tamanhos}}    & \multicolumn{1}{c|}{Ágil}     & \multicolumn{1}{c|}{39\%}       & \multicolumn{1}{c|}{52\%}       & 9\%    \\ \cline{2-5}
 \multicolumn{1}{|c|}{}                                      & \multicolumn{1}{c|}{Cascata} & \multicolumn{1}{c|}{11\%}       & \multicolumn{1}{c|}{60\%}       & 29\%   \\ \hline
 \multicolumn{5}{|c|}{}                                                                                                                                                    \\ \hline
-\multicolumn{1}{|c|}{\multirow{2}{*}{Grande}}  & \multicolumn{1}{c|}{Ágil}     & \multicolumn{1}{c|}{18\%}       & \multicolumn{1}{c|}{59\%}       & 23\%   \\ \cline{2-5} 
+\multicolumn{1}{|c|}{\multirow{2}{*}{Grande}}  & \multicolumn{1}{c|}{Ágil}     & \multicolumn{1}{c|}{18\%}       & \multicolumn{1}{c|}{59\%}       & 23\%   \\ \cline{2-5}
 \multicolumn{1}{|c|}{}                                      & \multicolumn{1}{c|}{Cascata} & \multicolumn{1}{c|}{3\%}        & \multicolumn{1}{c|}{55\%}       & 42\%   \\ \hline
 \multicolumn{5}{|c|}{}                                                                                                                                                    \\ \hline
-\multicolumn{1}{|c|}{\multirow{2}{*}{Médio}} & \multicolumn{1}{c|}{Ágil}     & \multicolumn{1}{c|}{27\%}       & \multicolumn{1}{c|}{62\%}       & 11\%   \\ \cline{2-5} 
+\multicolumn{1}{|c|}{\multirow{2}{*}{Médio}} & \multicolumn{1}{c|}{Ágil}     & \multicolumn{1}{c|}{27\%}       & \multicolumn{1}{c|}{62\%}       & 11\%   \\ \cline{2-5}
 \multicolumn{1}{|c|}{}                                      & \multicolumn{1}{c|}{Cascata} & \multicolumn{1}{c|}{7\%}        & \multicolumn{1}{c|}{68\%}       & 25\%   \\ \hline
 \multicolumn{5}{|c|}{}                                                                                                                                                    \\ \hline
-\multicolumn{1}{|c|}{\multirow{2}{*}{Pequeno}}  & \multicolumn{1}{c|}{Ágil}     & \multicolumn{1}{c|}{58\%}       & \multicolumn{1}{c|}{38\%}       & 4\%    \\ \cline{2-5} 
+\multicolumn{1}{|c|}{\multirow{2}{*}{Pequeno}}  & \multicolumn{1}{c|}{Ágil}     & \multicolumn{1}{c|}{58\%}       & \multicolumn{1}{c|}{38\%}       & 4\%    \\ \cline{2-5}
 \multicolumn{1}{|c|}{}                                      & \multicolumn{1}{c|}{Cascata} & \multicolumn{1}{c|}{44\%}       & \multicolumn{1}{c|}{45\%}       & 11\%   \\ \hline
 \end{tabular}
 \end{table}
-
 {\color{corVitoria}
 \newpage
 \subsection{Kanban}
@@ -169,20 +126,16 @@ Na tabela \ref{chaos_table} podemos observar a comparação de sucesso entre mé
 \par
 Esse método é baseado em um sistema puxado, no qual novas atividades são iniciadas conforme a capacidade da equipe. Essas peculiaridades tornam o \textit{Kanban} uma ferramenta flexível e fácil de aplicar em diferentes contextos.
 Nesse sentido, o estudo publicado pela \cite{mendes2018} propõe a utilização da mineração de processos como uma forma de complementar e melhorar o \textit{Kanban} \textcolor{lucasColor}{através da identificação de desvios, gargalos, impactos e resultado de melhorias.}
-
 Apesar dessas vantagens, o método apresenta limitações quando se trata de analisar de forma mais aprofundada o desempenho dos processos. Nesse sentido, o estudo publicado propõe a utilização da mineração de processos como uma forma de complementar o \textit{Kanban}, trazendo uma visão mais analítica e baseada em dados.
 A mineração de processos permite analisar registros reais das atividades realizadas, como o tempo gasto em cada etapa e o caminho percorrido pelas tarefas ao longo do fluxo. Com isso, é possível identificar gargalos, atrasos e até diferenças entre o processo planejado e o que realmente acontece na prática — algo que nem sempre é visível apenas com o uso do \textit{Kanban}.
-
 Dessa forma, a combinação entre \textit{Kanban} e mineração de processos se mostra bastante interessante, pois une a organização visual com uma análise mais profunda dos dados. Isso contribui para uma melhor compreensão do trabalho realizado e favorece a melhoria contínua, tornando a gestão de tarefas mais eficiente e bem fundamentada.}
 \par
-
 \begin{figure}[h]
 \centering
 \includegraphics[width=\textwidth]{kanban_board.png}
 \caption{Exemplo de quadro Kanban}
 \label{kanban_board}
 \end{figure}
-
 {\color{lucasColor}
 \newpage
 \subsection{Design Thinking} \label{design_thinking}
@@ -190,76 +143,56 @@ O \textit{Design Thinking} é uma abordagem centrada no usuário que busca enten
 \par
 No contexto da Engenharia de Requisitos Ágil, \cite{pereira2021} cita que o Design Thinking se mostra eficaz na elicitação de requisitos ao incentivar a exploração do problema antes da definição das soluções, além de corroborar para o entendimento compartilhado entre time de engenharia e cliente, contribuindo para melhoria da qualidade dos requisitos e reforçando práticas ágeis como \textit{feedback} contínuo, adaptação a mudanças e entrega incremental de valor.
 }
-
 \subsection{Git Lab} \label{git_lab}
-    Se tem também no contexto das ferramentas de apoio à engenharia de requisitos ágil o estudo de  \cite{Arachchi2018}. O mesmo propõe uma extensão do pipeline de CI/CD com três fases automatizadas \textit{ benchmark, load test e scaling} com o objetivo de garantir que as entregas realizadas ao fim de cada\textit{ sprint} não apenas funcionem corretamente, mas também atendam aos requisitos solicitados. 
-    
+    Se tem também no contexto das ferramentas de apoio à engenharia de requisitos ágil o estudo de  \cite{Arachchi2018}. O mesmo propõe uma extensão do pipeline de CI/CD com três fases automatizadas \textit{ benchmark, load test e scaling} com o objetivo de garantir que as entregas realizadas ao fim de cada\textit{ sprint} não apenas funcionem corretamente, mas também atendam aos requisitos solicitados.
     Esse estudo demonstra que o \textit{GitLab}, ao integrar CI/CD nativamente, passa a atuar como infraestrutura de suporte à gestão e verificação de requisitos em ambientes dinâmicos. Pois como apontado pelo estudo, práticas ágeis introduzem novas funcionalidades a cada \textit{sprint}, o que faz com que seja indispensável a existência de ferramentas que verifiquem continuamente se os requisitos estão sendo atendidos. O \textit{GitLab} cumpre esta função como uma ferramenta para garantir a qualidade e a rastreabilidade dos requisitos ao longo de toda a construção do software.
-
 \subsection{Jira} \label{Jira}
 Já o JIRA é uma ferramenta que segundo o estudo de \cite{Sarkan2011} demonstra que o mesmo funciona como um mecanismo de organização e rastreabilidade dos requisitos ao longo das \textit{sprints}, permitindo que as equipes acompanhem o progresso das demandas de forma estruturada e contínua. O estudo fala também que ele serve para garantir que os requisitos sejam gerenciados de maneira iterativa e colaborativa, características essenciais da engenharia de requisitos ágil. Portanto, o JIRA é uma ferramenta que opera como um conector entre as demandas dos \textit{stakeholders} e a equipe de desenvolvimento.
-
 \subsection{Trello} \label{Trello}
 \textit{Trello} serve também como ferramenta ágil, o estudo de \cite{Sravan2024}, apresenta o \textit{Trello} e suas funcionalidades no contexto ágil. Ele age como um recurso para ordenar as \textit{user stories e as sprints}, demonstrando como essas funcionalidades se alinham diretamente às práticas de levantamento, organização e priorização de requisitos em ambientes ágeis. Com isso o \textit{Trello} nada mais é do que uma ferramenta que apoia o fluxo de requisitos ao longo das iterações do desenvolvimento, permitindo que equipes organizem e acompanhem as demandas de forma colaborativa e transparente. Sua adoção em projetos com metodologias ágeis contribui para uma gestão de requisitos mais dinâmica e adaptável às constantes mudanças que caracterizam esse modelo de desenvolvimento de software.
-
 {\color{DeiviDColor}
 \section{Trabalhos Relacionados}
-
 Diante da análise de trabalhos relacionados à Engenharia de Requisitos Ágil, percebe-se que a maioria dos estudos \textcolor{lucasColor}{concentram-se nas pautas de história de usuários (ou \textit{user stories}), gerenciamento de \textit{backlog}, qualidade de Software e entrega contínua. Portanto, observa-se um atendimento parcial à proposta apresentada}, enquanto a integração entre requisitos e \textit{DevOps}, se configuraram como um tema menos listado nos portais de pesquisa de acordo com o que este trabalho visa repassar a seus leitores.
- 
 \par
 \textcolor{lucasColor}{
 O estudo \cite{coutinho2022} destacam que as práticas ágeis abrem mão da documentação formal de requisitos para melhorar, priorizar e manter a comunicação contínua entre o cliente e o time. Apesar das entregas serem contínuas e mais rápidas por conta da metodologia, não pode-se abrir mão da qualidade, sendo assim o estudo enfatiza os testes de Software, para que a entrega não seja impactada com \textit{bugs}/falhas inesperadas.  Também foram metrificadas as graduações realizadas/em andamento pelos mais de 70 entrevistados e como a metodologia ágil \textit{Scrum} é implantada em seus times, trazendo informações com os percentuais de aspectos aplicados referentes a esta prática. Um item quantificado é o desafio apresentado pelos participantes da pesquisa a respeito da rápida resposta às mudanças de requisitos no projeto, sendo relatada por 52.2\% dos entrevistados.}
 \par
-No entanto, \textcolor{lucasColor}{ainda há uso dos requisitos tradicionais, porém são menos adotados atualmente na indústria}, pois de acordo com \cite{Batool}, \textcolor{lucasColor}{as \textit{user stories}} são mais eficazes do que os requisitos tradicionais, os quais focam na análise técnica sendo mais lenta e improdutiva quando comparada a \textcolor{lucasColor}{requisitos ágeis}. Tal visão converge nesta literatura, pois enquanto a engenharia de requisitos tradicionais trabalha com algumas fases abstratas, as \textcolor{lucasColor}{histórias de usuários focam nas pendências concretas do produto.} 
-
+No entanto, \textcolor{lucasColor}{ainda há uso dos requisitos tradicionais, porém são menos adotados atualmente na indústria}, pois de acordo com \cite{Batool}, \textcolor{lucasColor}{as \textit{user stories}} são mais eficazes do que os requisitos tradicionais, os quais focam na análise técnica sendo mais lenta e improdutiva quando comparada a \textcolor{lucasColor}{requisitos ágeis}. Tal visão converge nesta literatura, pois enquanto a engenharia de requisitos tradicionais trabalha com algumas fases abstratas, as \textcolor{lucasColor}{histórias de usuários focam nas pendências concretas do produto.}
 Quanto ao \textcolor{lucasColor}{\textit{backlog management}}      \cite{Kleophas}. Demonstram que o gerenciamento de requisitos atualmente enfrenta desafios significativos de organização, principalmente em times/equipes remotas onde a comunicação nem sempre é clara e eficaz, \textcolor{lucasColor}{colocando} em segundo plano o tratamento adequado \textcolor{lucasColor}{do \textit{backlog} de produto}. Neste quesito as pesquisas divergem pois, em diversos casos há indícios de que o trabalho presencial não produz tanto quanto remoto, quando aplicado em Engenharia de Requisitos o mesmo se sucede \textcolor{lucasColor}{no \textit{backlog management}}, pois as tarefas podem ser cumpridas com mais eficácia quando constituídas etapa a etapa e após isso levada ao grupo, permitindo ao desenvolvedor uma maior autonomia.
-
 \textcolor{lucasColor} {
 Para uma integração contínua e identificação precoce de erros, o estudo \cite{agile_devops_2025} propõe a integração entre práticas ágeis e \textit{DevOps}. Os autores apresentam uma combinação de diferentes critérios para priorizar a execução de testes, tais como histórico de falhas, porcentagem de cobertura de testes no código e criticidade de requisitos. Os resultados apresentados indicam que essa abordagem pode aumentar a eficiência para detectar precocemente os defeitos, adaptar-se a mudança de requisitos e contribuir para maior qualidade/rapidez nas entregas, uma vez que os testes são executados por esteira e priorizados por criticidade. Desse modo, o estudo evidencia que a integração da priorização inteligente e testes contínuos é relevante na Engenharia de Requisitos Ágil para validação de requisitos e ciclos de desenvolvimentos mais rápidos.}
-
 {\color{matheus}
-Ademais, o estudo \cite{coperacao} propõe a integração do \textit{Design Thinking} ao \textit{framework Scrum} para aprimorar a engenharia de requisitos, focando na melhoria da compreensão das necessidades do cliente. 
-Os autores apontam que deficiências no \textit{Scrum} podem afetar o tempo, o custo e a qualidade do produto. 
-No entanto, a pesquisa focou apenas em aspectos estruturais e metodológicos, sem se aprofundar na análise da influência da comunicação e da colaboração entre os membros da equipe. 
+Ademais, o estudo \cite{coperacao} propõe a integração do \textit{Design Thinking} ao \textit{framework Scrum} para aprimorar a engenharia de requisitos, focando na melhoria da compreensão das necessidades do cliente.
+Os autores apontam que deficiências no \textit{Scrum} podem afetar o tempo, o custo e a qualidade do produto.
+No entanto, a pesquisa focou apenas em aspectos estruturais e metodológicos, sem se aprofundar na análise da influência da comunicação e da colaboração entre os membros da equipe.
 De acordo com \textit{Wiegers}, a comunicação ineficiente pode levar a requisitos que são incompletos ou com pouca qualidade, o que, por sua vez, afeta negativamente a qualidade do produto final. Consequentemente, percebe-se uma lacuna na exploração dos fatores humanos que são importantes para a qualidade dos requisitos em contextos ágeis.
-
-Além disso, o estudo de \cite{prioridade} apresenta o \textit{ScrumQuest} que é uma ferramenta educacional criada para ensinar o \textit{Scrum}, focando no planejamento de \textit{sprints}. 
+Além disso, o estudo de \cite{prioridade} apresenta o \textit{ScrumQuest} que é uma ferramenta educacional criada para ensinar o \textit{Scrum}, focando no planejamento de \textit{sprints}.
 O estudo que o apresenta destaca que métodos práticos ajudam os alunos a entender melhor como organizar e executar tarefas em ambientes ágeis.
-
-Apesar disso, o trabalho é bem focado no lado educacional, o que faz com que não se aprofunde em aspectos importantes da engenharia de requisitos ágil, pois o estudo não fala sobre como priorizar requisitos ou definir funcionalidades, o que acaba limitando o uso das práticas ensinadas no mundo profissional. 
-No desenvolvimento de software ágil, A priorização de requisitos serve exatamente para decidir a ordem de desenvolvimento das funcionalidades. 
-De acordo com \cite{beck2001} o foco é simples: usar os recursos da melhor forma possível e entregar o que é mais importante para o cliente o quanto antes. 
+Apesar disso, o trabalho é bem focado no lado educacional, o que faz com que não se aprofunde em aspectos importantes da engenharia de requisitos ágil, pois o estudo não fala sobre como priorizar requisitos ou definir funcionalidades, o que acaba limitando o uso das práticas ensinadas no mundo profissional.
+No desenvolvimento de software ágil, A priorização de requisitos serve exatamente para decidir a ordem de desenvolvimento das funcionalidades.
+De acordo com \cite{beck2001} o foco é simples: usar os recursos da melhor forma possível e entregar o que é mais importante para o cliente o quanto antes.
 Desta forma leva-se em conta o valor para o negócio, o quão urgente é, o trabalho que vai dar para implementar, e se tem alguma dependência ou risco. Assim, as decisões são mais rápidas e ficam alinhadas com o que o projeto realmente precisa.
-
 }
-
 {\color{corVitoria}
-O cenário atual da Engenharia de Requisitos tem testemunhado uma crescente adoção de abordagens ágeis, impulsionada pela demanda por maior celeridade e flexibilidade no desenvolvimento de software. 
+O cenário atual da Engenharia de Requisitos tem testemunhado uma crescente adoção de abordagens ágeis, impulsionada pela demanda por maior celeridade e flexibilidade no desenvolvimento de software.
 Uma análise aprofundada da literatura revela que muitos estudos convergem para as práticas essenciais das metodologias ágeis, com especial atenção às histórias de usuário e à gestão do \textit{backlog}.
-
-As histórias de usuário emergem como um pilar fundamental, permitindo a documentação de requisitos de forma direta e compreensível. 
-Sua natureza concisa evita a proliferação de documentos extensos e excessivamente técnicos, o que, por sua vez, otimiza a comunicação entre as equipes de desenvolvimento e partes interessadas. 
+As histórias de usuário emergem como um pilar fundamental, permitindo a documentação de requisitos de forma direta e compreensível.
+Sua natureza concisa evita a proliferação de documentos extensos e excessivamente técnicos, o que, por sua vez, otimiza a comunicação entre as equipes de desenvolvimento e partes interessadas.
 Além disso, essa abordagem facilita a incorporação de ajustes e mudanças ao longo do ciclo de vida do projeto.
-
-
-Paralelamente, a gestão do \textit{backlog} constitui outro tópico de relevância, sendo crucial para a organização e priorização das atividades. 
-Pesquisas indicam que essa etapa pode apresentar desafios consideráveis, particularmente em contextos de equipes distribuídas ou diante de múltiplas tarefas simultâneas. 
-Nesse sentido, o capítulo elaborado por \cite{Souza2017} apresentam uma abordagem prática para a adoção de processos e ferramentas ágeis na gestão de projetos, destacando a importância da integração entre metodologias como \textit{Scrum} e \textit{Kanban} com ferramentas de apoio, como \textit{Redmine} e \textit{Git}, para aumentar a eficiência e o controle das atividades. 
+Paralelamente, a gestão do \textit{backlog} constitui outro tópico de relevância, sendo crucial para a organização e priorização das atividades.
+Pesquisas indicam que essa etapa pode apresentar desafios consideráveis, particularmente em contextos de equipes distribuídas ou diante de múltiplas tarefas simultâneas.
+Nesse sentido, o capítulo elaborado por \cite{Souza2017} apresentam uma abordagem prática para a adoção de processos e ferramentas ágeis na gestão de projetos, destacando a importância da integração entre metodologias como \textit{Scrum} e \textit{Kanban} com ferramentas de apoio, como \textit{Redmine} e \textit{Git}, para aumentar a eficiência e o controle das atividades.
 No entanto, a estruturação eficaz do \textit{backlog} é consistentemente associada à manutenção da ordem no projeto e à elevação da eficiência operacional.
-
 A comparação entre métodos ágeis e tradicionais é um tema recorrente no campo científico.
-Enquanto os modelos convencionais se caracterizam por um planejamento mais rígido e detalhado, as metodologias ágeis se distinguem pela sua inerente capacidade de adaptação e resposta contínua a novas informações. 
+Enquanto os modelos convencionais se caracterizam por um planejamento mais rígido e detalhado, as metodologias ágeis se distinguem pela sua inerente capacidade de adaptação e resposta contínua a novas informações.
 Essa flexibilidade tem levado muitas organizações a preferir as abordagens ágeis para navegar pela complexidade e dinamismo dos projetos de software contemporâneos.
-Por fim, observa-se uma lacuna na exploração da sinergia entre a Engenharia de Requisitos Ágil e as práticas de desenvolvimento contínuo. 
+Por fim, observa-se uma lacuna na exploração da sinergia entre a Engenharia de Requisitos Ágil e as práticas de desenvolvimento contínuo.
 A integração dessas áreas representa um potencial significativo para harmonizar o planejamento dos requisitos com a execução e entrega do software, sugerindo um campo fértil para futuras investigações e inovações.
-
 Em síntese, o corpo de trabalhos relacionados demonstra que a Engenharia de Requisitos Ágil é um domínio em constante evolução, continuamente apresentando novas possibilidades e soluções para os desafios inerentes ao desenvolvimento de software moderno.
 }
 \textcolor{DeiviDColor}{
 Portanto, a partir desta pesquisa foi possível compreender que a Engenharia de Requisitos Ágil tem uma grande importância pois acelera a produção integrando e desanexando determinadas fases para que o processamento seja mais eficaz, isto fica claro quando comparado às fontes utilizadas para conferência desta pesquisa.
 }
-
 }
 {\color{matheus}
 \section{Ferramentas}
@@ -269,110 +202,67 @@ Além disso, técnicas como \textit{user stories} são muito utilizadas para des
 }
 \par
 \textcolor{FernandoColor}{
-Outro \textit{software} utilizado é o \textit{Redmine} que segundo \cite{Sarkan2011}, é uma aplicação web para gestão de projetos desenvolvida usando a \textit{Ruby on Rails framework}, ele é multiplataforma e pode ser combinado com vários bancos de dados como o \textit{MySQL}, além de ser código aberto sob as diretrizes da GNU(\textit{General Public versão 2}). O \textit{Redmine} também pode ser usado para gerenciar \textit{bugs}, e o mesmo possui diversos \textit{plugins} que adicionam funcionalidades diferentes a ele, como o \textit{Kanban}, \textit{Scrum Redmine Plugin}, etc.} 
-
+Outro \textit{software} utilizado é o \textit{Redmine} que segundo \cite{Sarkan2011}, é uma aplicação web para gestão de projetos desenvolvida usando a \textit{Ruby on Rails framework}, ele é multiplataforma e pode ser combinado com vários bancos de dados como o \textit{MySQL}, além de ser código aberto sob as diretrizes da GNU(\textit{General Public versão 2}). O \textit{Redmine} também pode ser usado para gerenciar \textit{bugs}, e o mesmo possui diversos \textit{plugins} que adicionam funcionalidades diferentes a ele, como o \textit{Kanban}, \textit{Scrum Redmine Plugin}, etc.}
 \textcolor{FernandoColor}{
 Segundo \cite{Souza2017}, as principais funcionalidades destacam-se: suporte para múltiplos projetos, controle de acesso configurável com base em funções, sistema de rastreamento de problemas flexível, integração de gráficos e calendários de \textit{Gantt}, gerenciamento de notícias, documentos e arquivos, \textit{feeds} e notificações por \textit{e-mail}, \textit{wiki} e fórum dedicados a cada projeto, rastreamento de tempo, campos personalizados aplicáveis a problemas, registros de horas, projetos e usuários, integração com sistemas de controle de versão (como \textit{SVN}, \textit{CVS}, \textit{Git} e \textit{Mercurial}), criação e gerenciamento de \textit{e-mails}, suporte à autenticação \textit{LDAP}, compatibilidade com diversos idiomas e integração com diferentes bancos de dados.}
-
 \textcolor{FernandoColor}{
 Como exemplo de uma das funcionalidades do \textit{Redmine}, \cite{Souza2017} apresenta o \textit{Sprint Board} do \textit{Scrum Redmine Plugin}, em cada \textit{Sprint} os itens ficam nos quadros onde podem ser trocados de coluna conforme o progredir do projeto, dando visibilidade para a equipe do projeto. Outra funcionalidade é o \textit{Product Backlog}, onde estão os itens a serem desenvolvidos, assim que são colocados nas \textit{sprints} ou são resolvidos, então eles deixam de fazer parte do \textit{backlog}, isso torna mais fácil o acompanhamento do número de itens que estão na fila para execução e apresentados aos clientes para priorização. Também há o \textit{Agile Board} do \textit{plugin Agile (light)}, que é uma versão mais simples do formato do quadro \textit{Kanban}, contendo apenas três colunas (Nova, Em Andamento, Feedback) onde os itens podem ser arrastados de uma para outra para demonstrar o progresso do projeto, por sua utilização ser simples, isso o torna melhor para projetos mais simples, segundo \cite{Souza2017}. O \textit{Redmine} possui também outras funcionalidades como o calendário para acompanhar as datas de início e término de tarefas  criadas, além de uma aba de acompanhamento de \textit{Sprints} que mostra os itens relacionados, percentual de conclusão tarefas e ainda resumo de datas planejadas. O \textit{Redmine} também contém um \textit{plugin} que adiciona uma série de
 métricas, gráficos e indicadores que facilita gerenciar o acompanhamento.
 } \par \textcolor{FernandoColor}{
 Outra ferramenta amplamente utilizada é o \textit{Git}, que é um sistema de controle de versão distribuído e um sistema de gerenciamento de código fonte, cada diretório de trabalho é um repositório com um histórico completo, que ajuda no monitoramento das revisões de código. \textit{Git} foi criado por Linus Torvalds, o mesmo criador do Linux, ele também é um software livre, distribuído sob termos da Licença GNU \textit{General Public versão 2}. O \textit{Git} e o \textit{Redmine} também são interoperáveis entre si, com um \textit{plugin} também possível a rastrear os requisitos destacados nas atividades das \textit{sprints} com o código fonte. O responsável pelo versionamento do código pode, no \textit{commit}, colocar uma \textit{tag} em uma funcionalidade e sua referência será visível no código-fonte desenvolvido para aquele item ser atendido. "A integração e como instalar esses softwares está detalhado nos seus endereços online." \cite{Souza2017}.
 }
-
-
-
     O \textit{GitLab} é uma plataforma de desenvolvimento que integra controle de versão e pipelines de CI/CD, permitindo que equipes ágeis automatizem a validação contínua dos requisitos a cada entrega de \textit{sprint}, pois o estudo de \cite{Safari2020} garante que o mesmo da maior rastreabilidade e qualidade no ciclo de desenvolvimento.
-
 O Jira, é uma ferramenta de gerenciamento de projetos amplamente utilizada em equipes ágeis, que segundo \cite{Filion2017} permite o rastreamento de tarefas, organização do \textit{backlog} e acompanhamento de \textit{sprints}, sendo especialmente eficaz no gerenciamento e priorização de requisitos ao longo do desenvolvimento.
-
-
 Por meio de \cite{Naik2019} pode-se compreender que o \textit{Trello} é uma ferramenta visual de gerenciamento de projetos baseada no método \textit{Kanban}, que permite organizar requisitos em quadros, listas e cartões, facilitando o acompanhamento das demandas de forma colaborativa e transparente ao longo das iterações ágeis.
-
-
-
-
 {\color{lucasColor}
-
-
 Portanto, conclui-se que a adoção das práticas ágeis baseadas no \textit{Scrum e Kanban}, como o fluxo de escopo contínuo, equipes multifuncionais, RE integrada e o detalhamento iterativo, permite que as equipes consigam ser mais eficazes em contextos/ambientes complexos e dinâmicos. A abordagem favorece a colaboração entre área de negócio/produto e engenharia, melhora a comunicação, reduz desperdícios e a capacidade de adaptação a mudança de requisitos, resultando em entregas mais próximas às expectativas do cliente. Apesar de apresentar muitos pontos positivos, se a equipe não tiver maturidade organizacional e uma boa comunicação é possível que gere estimativas de entregas equivocadas por mal entendimento das prioridades e requisitos, resultando em retrabalho e maiores custos para a empresa.
 }
 {\color{matheus}
-
 Diante das abordagens discutidas anteriormente, torna-se possível observar a aplicação prática desses conceitos no contexto da Engenharia de Requisitos Ágil. Assim como a priorização de requisitos, também representa uma das principais aplicações, sendo essencial para garantir a entrega de valor ao cliente de forma contínua. Dessa forma, conforme afirmado por \cite{mike}, as equipes lidam com múltiplas demandas simultâneas, o que torna necessário definir quais funcionalidades devem ser implementadas primeiro em ambientes reais de desenvolvimento. Nesse contexto, critérios como valor de negócio, urgência e impacto para o usuário são utilizados para ajudar a tomada de decisão, permitindo que os requisitos mais relevantes sejam desenvolvidos nas primeiras interações.
 \par
 Além disso, a priorização dos requisitos geralmente é feita pelo \textit{backlog} do produto. Nele, os requisitos são sempre arrumados e atualizados, se ajustando às novas necessidades. É importante que os \textit{stakeholders} participem, pois isso garante que as prioridades sejam definidas de um jeito melhor e fiquem mais alinhadas com o que o sistema precisa.
 \par
 Assim, observa-se que a aplicação prática da priorização de requisitos permite que as equipes desenvolvam software de maneira mais eficiente e estratégica, mantendo o foco naquilo que gera valor para o usuário final e contribuindo para o sucesso do projeto.
-
     }
 \section{Aplicações Práticas} \label{sec:aplicaçoes_práticas}
 No estudo escrito por \cite{bjarnason2011agile}, é citado um caso de estudo baseado em dados empíricos de uma empresa que tem por volta de 5000 funcionários e atua na área de sistemas embarcados. Projetos característicos dessa companhia são grandes em quesito de complexidade e tempo de implementação. O \textit{lead time} (tempo considerado entre a criação da \textit{user story} no \textit{backlog} e a entrega ao cliente) é acima de 2 anos e desenvolve de 60 a 80 novas funcionalidades, abrangendo cerca de 1000 requisitos detalhados. Para ser possível encarar o desafio da alta volatilidade de mudança de requisitos, a empresa passou a usar um novo método de desenvolvimento apoiado no \textit{Scrum}.
 A primeira coisa a ser feita foi desfazer o time responsável pela criação de requisitos e integrá-lo parte no time de negócio e parte no de engenharia. Ainda foi citado pela autora a integração de cinco práticas ágeis, definidas como:
 Fluxo de escopo contínuo é uma abordagem onde o escopo do software não é definido de forma fixa no início, mas evolui ao longo do projeto. As funcionalidades são listadas em ordem de prioridade, onde quem decide isso é o time de negócio, podendo ser continuamente repriorizada. A equipe de engenharia fica responsável por estimar o tempo com base no time disponível (\textit{capacity}). Esta prática demonstrou reduzir os desperdícios de esforços e aumentar a motivação da equipe.
-
 A equipe de desenvolvimento multifuncional é uma prática que consiste em alocar um representante de negócio do cliente no time. Com essa aplicação, visa preencher as lacunas de comunicação, diminuir o excesso de escopo e clarificar os requisitos.
-
-A engenharia de requisitos integrada, por sua vez, faz com que as tarefas de Engenharia de Requisitos agora façam parte das atividades do time de desenvolvimento, sendo a criação, documentação e detalhamento formal dos requisitos/funcionalidades junto ao representante do cliente. Essa ação propõe-se a discutir ativamente sobre os requisitos por parte do time de negócio e engenharia, o que aumenta a capacidade de encontrar soluções que atendam aos critérios de ambas as partes. 
-
-O detalhamento gradual e iterativo de requisitos consiste em uma definição inicial de requisitos em alto nível e após isso refinados gradualmente e iterativamente ao longo do projeto pela equipe de engenharia para que sejam desmembrados em requisitos mais detalhados. Os entrevistados mencionaram a redução do esforço desperdiçado, pois antes haviam de detalhar e documentar os requisitos antes do projeto iniciar, agora com o detalhamento somente antes de iniciar a implementação, os requisitos são menos propensos a mudanças e consequentemente mais estáveis. 
-
+A engenharia de requisitos integrada, por sua vez, faz com que as tarefas de Engenharia de Requisitos agora façam parte das atividades do time de desenvolvimento, sendo a criação, documentação e detalhamento formal dos requisitos/funcionalidades junto ao representante do cliente. Essa ação propõe-se a discutir ativamente sobre os requisitos por parte do time de negócio e engenharia, o que aumenta a capacidade de encontrar soluções que atendam aos critérios de ambas as partes.
+O detalhamento gradual e iterativo de requisitos consiste em uma definição inicial de requisitos em alto nível e após isso refinados gradualmente e iterativamente ao longo do projeto pela equipe de engenharia para que sejam desmembrados em requisitos mais detalhados. Os entrevistados mencionaram a redução do esforço desperdiçado, pois antes haviam de detalhar e documentar os requisitos antes do projeto iniciar, agora com o detalhamento somente antes de iniciar a implementação, os requisitos são menos propensos a mudanças e consequentemente mais estáveis.
 Por fim, as histórias de usuário e critérios de aceite, onde a definição de requisitos através de história de usuário foi citada por parte das pessoas entrevistadas como uma forma de facilitar a comunicação entre a parte de negócio e engenharia e assim aumentar as chances de atender as expectativas do cliente.
 \section{Vantagens e Desvantagens} \label{sec:vantagens_desvantagens}
-
-
-
 {\color{DeiviDColor}
 Quando fala-se na engenharia de requisitos ágil, pensa-se logo na agilidade que a mesma pode oferecer aos funcionários, dentre o projeto, e como isto pode ser constituído, na maioria das ocasiões a tentativa de encontrar o caminho mais rápido acaba comprometendo o trabalho dos desenvolvedores como no caso da especificação de requisitos.
-
 Pois é neste fator que \cite{Medeiros2020} retrata a ideia desvantajosa da ERA onde o ponto central de trabalhar alinhado aos desejos do cliente, faz com que falte as devidas informações a quem desenvolve, indo desde dados pouco especificados  até incompletos, deixando parte da equipe deslocada em suas funções.
-
 Ainda falando das desvantagens da engenharia de requisitos ágil além da comunicação desafiadora; má especificação dos requisitos há também a extensão do projeto e a limitação da metodologia dentro dele, pois de acordo com \cite{Prateek2023} a ERA não consegue operar bem em projetos de larga escala, já que nestes casos os métodos utilizados não obtiveram bons resultados devido ao acúmulo de seções e informações para a conclusão da tarefa.
-
 No entanto, em contrapartida em sistemas mais simples, curtos e menos complexos a engenharia de requisitos ágil é muito vantajosa, pois além de acelerar a produção, se desenvolve de acordo com as necessidades reais do cliente e conclui ainda mais cedo a aplicação que já era pensada em ser constituída  o mais breve possível.
 }
-
 \section{Tendências e Desafios} \label{sec:tendencias_desafios}
-
 {\color{corVitoria}
 No presente cenário, o estudo apresentado por \cite{Ramya2023} destaca que a engenharia de requisitos em ambientes ágeis vem se tornando cada vez mais flexível, priorizando a comunicação direta e o uso de documentações mais simples, como histórias de usuário. Essa abordagem permite maior adaptação às mudanças ao longo do desenvolvimento, sendo considerada uma das principais tendências na área.
-
 O estudo observa que a redução da documentação formal e o aumento da colaboração entre equipes e \textit{stakeholders} contribuem para um processo mais dinâmico e alinhado às necessidades do cliente. A interação frequente entre os envolvidos favorece a identificação rápida de problemas e ajustes nos requisitos, tornando o desenvolvimento mais ágil e eficiente.
-
 Por outro lado, o estudo também evidencia desafios importantes. A falta de documentação mais detalhada pode gerar ambiguidades e diferentes interpretações dos requisitos, o que pode resultar em retrabalho. Além disso, dificuldades na comunicação entre os participantes do projeto podem comprometer o entendimento correto das funcionalidades a serem desenvolvidas.
-
 Outro ponto destacado é a constante mudança dos requisitos, que, apesar de ser uma característica positiva do modelo ágil, pode dificultar o planejamento e a organização do projeto quando não é bem gerenciada. Dessa forma, o estudo demonstra que, embora existam tendências voltadas à flexibilidade e colaboração, ainda é necessário equilíbrio entre adaptação e controle para garantir a qualidade do desenvolvimento de software.
 }
-
 \section{Considerações Finais} \label{sec:consideracoesfinais}
-
 {\color{FernandoColor}
-
 Diante do cenário exposto, \textcolor{lucasColor}{conclui-se} que a Engenharia de Requisitos Ágil (ERA) \textcolor{lucasColor}{é caracterizada como um processo estruturado importante da Engenharia de Software} no desenvolvimento \textcolor{lucasColor}{de aplicações contemporâneas}. \textcolor{lucasColor}{Esse processo destaca-se} em ecossistemas caracterizados pela volatilidade, nos quais a capacidade de adaptação contínua às demandas de mercado e às expectativas dos usuários finais constitui um fator crítico de sucesso.
-
-A adoção de \textit{frameworks} como \textit{Scrum} e \textit{Kanban} \textcolor{lucasColor}{transforma} a dinâmica operacional das equipes, \textcolor{lucasColor}{tornando-as mais flexíveis e colaborativas}. 
+A adoção de \textit{frameworks} como \textit{Scrum} e \textit{Kanban} \textcolor{lucasColor}{transforma} a dinâmica operacional das equipes, \textcolor{lucasColor}{tornando-as mais flexíveis e colaborativas}.
 Este modelo favorece a comunicação iterativa com os \textit{stakeholders}, assegurando a convergência entre o artefato desenvolvido e as necessidades reais do cliente. Consequentemente, a compreensão aprofundada dos requisitos reflete-se em entregas de maior valor agregado e eficiência operacional.
-
-No âmbito da ERA, a identificação de necessidades é pautada pelo contexto social de inserção do sistema e pela clareza \textcolor{lucasColor}{da comunicação} entre os envolvidos. 
+No âmbito da ERA, a identificação de necessidades é pautada pelo contexto social de inserção do sistema e pela clareza \textcolor{lucasColor}{da comunicação} entre os envolvidos.
 A seleção criteriosa de técnicas de elicitação é imperativa para garantir que os requisitos sejam compreendidos, validados e documentados de forma adequada, impactando diretamente a qualidade técnica e a conformidade do projeto. \textcolor{lucasColor}{Nesse contexto, o \textit{Design Thinking} apresenta-se como uma abordagem complementar relevante, que enfatiza a compreensão aprofundada das necessidades dos usuários por meio de práticas colaborativas e iterativas. Sua aplicação contribui para redução de ambiguidades na escrita/definição dos requisitos, promovendo etapas como ideação e prototipação antes de implementar as soluções.}
-
 Somado a isso, o suporte tecnológico, por meio de ferramentas de gestão de projetos e de sistemas de controle de versão, é essencial para a organização e acompanhamento das mudanças. A integração dessas ferramentas otimiza o fluxo de trabalho e potencializa a qualidade do produto final, permitindo que a equipe gerencie a evolução dos requisitos com rigor e agilidade.
-
-A análise de estudos de caso e trabalhos correlatos reitera as vantagens competitivas das metodologias ágeis, notadamente no que \textcolor{lucasColor}{diz respeito a velocidade} das entregas e a transparência comunicacional. 
+A análise de estudos de caso e trabalhos correlatos reitera as vantagens competitivas das metodologias ágeis, notadamente no que \textcolor{lucasColor}{diz respeito a velocidade} das entregas e a transparência comunicacional.
 Contudo, subsistem desafios estruturais, como a \textcolor{lucasColor}{comunicação/correlação entre diferentes times}, a complexidade na priorização de requisitos e a dependência crítica de interações frequentes.
-
-\textcolor{lucasColor}{Resumidamente}, a ERA representa uma abordagem robusta, cuja eficácia depende do domínio técnico, da maturidade organizacional e da fluidez comunicativa. 
+\textcolor{lucasColor}{Resumidamente}, a ERA representa uma abordagem robusta, cuja eficácia depende do domínio técnico, da maturidade organizacional e da fluidez comunicativa.
 Para investigações futuras, recomenda-se o exame da integração da ERA com práticas de \textit{DevOps}, bem como o desenvolvimento de estratégias para o aprimoramento da qualidade dos requisitos em ambientes de alta dinamicidade.
 }
-
 \section*{Declaração de Uso de Inteligência Artificial Generativa}\label{sec:IA}
-\textcolor{DeiviDColor}{Na construção deste estudo teve-se o uso da IA principalmente as LLMs (\textit{Chat GPT, Grammarly e Gemini }) para melhoria textual. 
+\textcolor{DeiviDColor}{Na construção deste estudo teve-se o uso da IA principalmente as LLMs (\textit{Chat GPT, Grammarly e Gemini }) para melhoria textual.
 A ferramenta foi utilizada nesse contexto para tradução, correção e coesão da escrita, bem como resumo de fontes utilizadas e direcionamento na pesquisa de obras bibliográficas usadas para embasamento.
 No que diz respeito a resumo de fontes os mesmos foram devidamente revisados, a fim de garantir a integridade da existência real das informações resumidas.}
-
-\bibliographystyle{sbc} 
+\bibliographystyle{sbc}
 \bibliography{bibliografia}
-
-
 \end{document}

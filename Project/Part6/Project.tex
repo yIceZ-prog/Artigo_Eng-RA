@@ -1,5 +1,4 @@
 \documentclass[12pt]{article}
-
 \usepackage{sbc-template}
 \usepackage{graphicx,url}
 \usepackage[utf8]{inputenc}
@@ -11,72 +10,16 @@
 \usepackage{indentfirst}
 \usepackage[hidelinks]{hyperref}
 \sloppy
-
-% =====================================================================
-% ESTADO DESTA VERSÃO (Part6)
-% =====================================================================
-% Produzido na Part1:
-%   - Estrutura completa do artigo conforme a norma da disciplina;
-%   - Seção 2 (Fundamentação Teórica) desenvolvida integralmente;
-%   - Base bibliográfica verificada (bibliografia.bib).
-% Produzido na Part2:
-%   - Seção 3 (Trabalhos Relacionados) desenvolvida integralmente,
-%     com comparação sistemática entre estudos e quadro-síntese.
-% Produzido na Part3:
-%   - Seção 4 (Aplicação Prática) desenvolvida integralmente, com
-%     quadro de alcance dos tipos de estudo empírico.
-% Produzido na Part4:
-%   - Seção 5 (Ferramentas) desenvolvida integralmente, com quadro de
-%     função e modelo de licenciamento.
-% Produzido na Part5:
-%   - Seção 6 (Vantagens e Desvantagens) desenvolvida integralmente,
-%     organizada em compensações, com quadro-síntese.
-% Produzido nesta etapa (Part6):
-%   - Seção 7 (Desafios e Tendências) desenvolvida integralmente, com
-%     quadro de maturidade da evidência e agenda de pesquisa;
-%   - Duas novas referências verificadas: zhao2021, norheim2024.
-%   - CONCLUÍDAS todas as seções de produção individual.
-% Pendente para a etapa final (produção coletiva):
-%   - Resumo, Introdução e Considerações Finais e Lições Aprendidas em
-%     versão definitiva; as versões atuais de resumo e introdução são
-%     preliminares e devem ser reescritas agora que as seções
-%     individuais estão consolidadas.
-%
-% COMPILAÇÃO
-% ---------------------------------------------------------------------
-% Os arquivos sbc-template.sty, sbc.bst e bibliografia.bib devem estar no
-% mesmo diretório deste arquivo. A sequência de compilação é obrigatória:
-%
-%     pdflatex Project
-%     bibtex   Project
-%     pdflatex Project
-%     pdflatex Project
-%
-% Executar apenas pdflatex faz todas as citações aparecerem como [?],
-% porque os rótulos (\bibcite) só são gravados no arquivo .aux a partir
-% do .bbl produzido pelo BibTeX. Se as citações persistirem como [?],
-% apague os arquivos auxiliares (.aux, .bbl, .blg, .out) e repita a
-% sequência: um .bbl vazio, gerado por uma execução anterior do BibTeX
-% sem o sbc.bst disponível, continua sendo reaproveitado nas compilações
-% seguintes.
-% =====================================================================
-
 \title{Da História de Usuário ao \textit{Feedback} de Produção: uma Análise
 Crítica da Engenharia de Requisitos Ágil e de sua Integração com \textit{DevOps}}
-
 \author{João Vitor Zanata Ferreira\inst{1}}
-
 \address{Engenharia de Software\\
   Universidade Federal do Pampa (Unipampa)\\
   Alegrete, RS -- Brazil
   \email{joaozanata.aluno@unipampa.edu.br}
 }
-
 \begin{document}
-
 \maketitle
-
-% PRELIMINAR (produção coletiva): reescrever na etapa final.
 \begin{abstract}
   Agile Requirements Engineering is frequently described as a replacement for
   traditional requirements practices. This paper examines that claim against
@@ -88,7 +31,6 @@ Crítica da Engenharia de Requisitos Ágil e de sua Integração com \textit{Dev
   limited. This version corresponds to an intermediate stage of the work and
   presents the theoretical foundation of the study.
 \end{abstract}
-
 \begin{resumo}
   A Engenharia de Requisitos Ágil é frequentemente descrita como substituta das
   práticas tradicionais de requisitos. Este artigo examina tal afirmação à luz
@@ -100,16 +42,7 @@ Crítica da Engenharia de Requisitos Ágil e de sua Integração com \textit{Dev
   pontos a evidência permanece limitada. Esta versão corresponde a uma etapa
   intermediária do trabalho e apresenta a fundamentação teórica do estudo.
 \end{resumo}
-
-% =====================================================================
 \section{Introdução}\label{sec:introducao}
-% PRELIMINAR (produção coletiva). Estrutura prevista:
-%   (a) contexto e motivação; (b) problema e justificativa;
-%   (c) objetivo e questões norteadoras; (d) método adotado;
-%   (e) organização do texto.
-% A redação definitiva depende da consolidação das seções individuais,
-% conforme a orientação de não antecipar conclusões coletivas.
-
 A adoção de métodos ágeis deslocou a Engenharia de Requisitos (ER) de uma etapa
 inicial e relativamente delimitada do ciclo de vida para uma atividade
 distribuída ao longo de todo o desenvolvimento. Esse deslocamento é
@@ -120,7 +53,6 @@ ramesh2010}. O problema investigado neste trabalho não é, portanto, se a
 Engenharia de Requisitos Ágil (ERA) é superior à abordagem tradicional, mas sob
 quais condições cada conjunto de práticas foi observado como adequado e quais
 custos acompanham os ganhos relatados.
-
 Um segundo recorte motiva o estudo. Revisões da área concentram-se em práticas
 internas ao ciclo de desenvolvimento, como histórias de usuário, priorização e
 refinamento iterativo \cite{inayat2015, heikkila2015}, enquanto a articulação
@@ -129,20 +61,13 @@ de entrega contínua e \textit{DevOps}, aparece com menor frequência. Como o
 \textit{feedback} de produção passa a constituir uma fonte de requisitos em
 sistemas entregues continuamente \cite{fitzgerald2017, maalej2016}, essa lacuna
 é relevante para a compreensão da ERA contemporânea.
-
-% Objetivo, questões norteadoras, método e organização: redigir na etapa final.
-
-% =====================================================================
 \section{Fundamentação Teórica}\label{sec:fundamentacao}
-
 Esta seção estabelece os conceitos utilizados no restante do artigo. A
 exposição não é meramente definicional: procura-se separar conceitos
 frequentemente tratados como equivalentes e explicitar, sempre que possível,
 qual é a base empírica de cada afirmação.
-
 \subsection{Engenharia de Requisitos: processo, produto e o que a agilidade
 desloca}\label{subsec:er}
-
 A Engenharia de Requisitos compreende as atividades de elicitação, análise,
 especificação, validação e gerenciamento das necessidades que um sistema deve
 atender \cite{sommerville2011, wiegers2013}. Duas dimensões costumam ser
@@ -154,7 +79,6 @@ abordagens ágeis alteram sobretudo a segunda dimensão, reduzindo o volume e a
 antecipação da documentação, sem eliminar a primeira. Afirmar que métodos
 ágeis ``dispensam'' a Engenharia de Requisitos confunde o abandono de um
 formato de documento com o abandono da atividade intelectual que ele registrava.
-
 O que a agilidade efetivamente desloca é o momento e o mecanismo da
 especificação. Em vez de uma definição extensa e antecipada, a especificação
 ocorre de forma incremental, próxima à implementação, apoiada em interação
@@ -167,10 +91,8 @@ correspondentes, entre eles a negligência de requisitos não funcionais, a
 dificuldade de avaliar impacto de mudanças e a dependência de disponibilidade
 do cliente. A leitura conjunta dos dois estudos é instrutiva: práticas e
 desafios não são listas independentes, e sim consequências do mesmo arranjo.
-
 \subsection{Requisitos funcionais, não funcionais e a fragilidade da
 dicotomia}\label{subsec:rf-rnf}
-
 Requisitos funcionais descrevem o que o sistema deve fazer; requisitos não
 funcionais descrevem restrições e propriedades de qualidade, como desempenho,
 disponibilidade, segurança e manutenibilidade \cite{sommerville2011}. A
@@ -182,7 +104,6 @@ verificação. A partir desse diagnóstico, o autor propõe uma classificação
 alternativa baseada em atributos de qualidade. Adotar acriticamente a dicotomia tende a produzir um efeito prático
 indesejado: requisitos de qualidade tornam-se residuais, tratados como aquilo
 que não coube na descrição funcional.
-
 Esse efeito é observável no contexto ágil. O mapeamento sistemático de
 \cite{behutiye2020} sobre gestão de requisitos de qualidade em desenvolvimento
 ágil e rápido registra que tais requisitos são frequentemente mal definidos e
@@ -191,9 +112,7 @@ agravar o problema, dada a ênfase na entrega rápida de funcionalidade. Trata-s
 de mapeamento da literatura, e não de medição direta em campo; a conclusão
 apropriada é que o problema é recorrentemente relatado, não que ele ocorra em
 toda equipe ágil.
-
 \subsection{Histórias de usuário: alcance e limites}\label{subsec:us}
-
 Histórias de usuário são descrições curtas de funcionalidade formuladas na
 perspectiva de quem a utilizará, cujo propósito declarado é sustentar
 conversação em vez de substituir a especificação \cite{cohn2004}. Essa
@@ -202,7 +121,6 @@ tradicionais. Uma história de usuário e uma especificação formal não são d
 formatos concorrentes para o mesmo objetivo: a primeira é um dispositivo de
 coordenação e planejamento, cuja completude é deliberadamente adiada; a segunda
 é um registro de compromisso, cuja completude é o objetivo.
-
 A comparação, portanto, precisa ser feita por dimensão. Quanto à
 \textit{comunicação}, histórias de usuário reduzem a barreira de participação de
 interessados não técnicos. Quanto à \textit{adaptabilidade}, seu baixo custo de
@@ -214,7 +132,6 @@ histórias, como ambiguidade, atomicidade violada e dependências implícitas, s
 frequentes o bastante para justificar verificação sistemática e ferramental
 dedicado. A existência do problema é evidência de que o formato, isoladamente,
 não garante qualidade de requisito.
-
 Há ainda evidência contrária à tese substitutiva. No survey conduzido por
 \cite{epifanio2023} com vinte e cinco engenheiros de requisitos da indústria
 brasileira, casos de uso e histórias de usuário foram apontados simultaneamente
@@ -225,7 +142,6 @@ anonimato que impede confirmar o perfil de todos os respondentes e ausência de
 generalização estatística. Ainda assim, é suficiente para relativizar a ideia de
 substituição integral, pois o que se observa é coexistência de formatos, com
 pesos variáveis conforme o contexto organizacional.
-
 Uma formulação defensável, portanto, é condicional. Histórias de usuário tendem
 a ser adequadas quando o domínio é conhecido pelos interessados, a mudança é
 frequente e o cliente participa continuadamente. Especificações mais formais
@@ -233,10 +149,8 @@ tendem a ser necessárias quando existem obrigações contratuais, exigências
 regulatórias, interfaces entre organizações ou requisitos cuja violação tem
 consequência crítica. Nessas situações, a memória do compromisso não pode
 depender da conversação.
-
 \subsection{\textit{Product Backlog} e gestão de \textit{backlog}}
 \label{subsec:backlog}
-
 Na definição normativa do \textit{framework Scrum}, o \textit{Product Backlog} é
 uma lista ordenada e emergente do que é necessário para melhorar o produto,
 comprometida com um objetivo de produto \cite{schwaber2020}. Essa definição
@@ -248,7 +162,6 @@ trabalho que emerge da prática, e não como especificação do produto. A disti
 tem consequência direta: tratar o \textit{backlog} como se fosse a especificação
 transfere a ele exigências de completude, consistência e rastreabilidade que
 sua natureza dinâmica não sustenta.
-
 Desse desalinhamento derivam problemas recorrentes de gestão. O crescimento
 indefinido da lista dilui a capacidade de decisão, pois itens antigos competem
 por atenção com itens recentes sem que seu contexto original permaneça
@@ -258,7 +171,6 @@ dependente da presença de indivíduos específicos, tipicamente o \textit{Produ
 Owner}, o que concentra risco. Por fim, a dissolução de itens grandes em itens
 menores ao longo do refinamento tende a romper o vínculo entre o item entregue e
 a necessidade que o originou, degradando a rastreabilidade.
-
 É importante distinguir três atividades frequentemente agrupadas sob o mesmo
 rótulo. O \textit{refinamento} decompõe e detalha itens, aumentando a
 compreensão; a \textit{priorização} ordena itens segundo valor, risco e
@@ -266,10 +178,8 @@ dependência; a \textit{estimativa} atribui expectativa de esforço. As três
 podem ocorrer na mesma cerimônia, mas respondem a perguntas diferentes e falham
 por motivos diferentes. Confundi-las é uma das origens da percepção de que
 ``o \textit{backlog} não funciona''.
-
 \subsection{Elicitação, negociação e validação em ciclos curtos}
 \label{subsec:validacao}
-
 Em ciclos curtos, elicitação e validação deixam de ser fases e passam a ser
 eventos recorrentes. A validação, em particular, tende a se apoiar em critérios
 de aceitação e na inspeção do incremento entregue, e não em revisão documental.
@@ -283,7 +193,6 @@ um estudo de caso único, com equipe pequena, em ambiente universitário e
 conduzido pelos próprios proponentes do método, seus resultados indicam
 viabilidade e apontam ajustes; não estabelecem eficácia comparativa frente a
 alternativas.
-
 Cabe ainda separar \textit{verificação} de \textit{validação}. Verificar é
 avaliar se o requisito está bem formado, ou seja, se é não ambíguo, testável e
 consistente com os demais. Validar é avaliar se ele corresponde à necessidade real do
@@ -291,9 +200,7 @@ interessado \cite{wiegers2013}. Práticas ágeis fortalecem sobretudo a segunda,
 por meio da exposição frequente do incremento ao cliente; a primeira depende de
 disciplina explícita, como a proposta por \cite{lucassen2016}, e não decorre
 automaticamente da iteratividade.
-
 \subsection{Mudança de requisitos: de anomalia a insumo}\label{subsec:mudanca}
-
 O \textit{Manifesto Ágil} enuncia a preferência por responder a mudanças em vez
 de seguir um plano \cite{beck2001}. A formulação é uma declaração de valores, e
 não um resultado empírico, distinção que o texto acadêmico precisa preservar.
@@ -305,7 +212,6 @@ especialmente o equilíbrio entre agilidade e estabilidade e a garantia de
 competência suficiente nas equipes multifuncionais. O tamanho da amostra e o
 caráter único do caso recomendam tratar esses achados como hipóteses bem
 fundamentadas sobre mecanismos, não como efeitos generalizáveis.
-
 Em escala maior, \cite{kasauli2021} sintetizam desafios de ER em
 desenvolvimento ágil de sistemas de grande porte, agrupando-os em torno da
 construção e manutenção de conhecimento compartilhado, de sua representação e
@@ -313,10 +219,8 @@ de sua integração ao processo e à organização. O padrão que emerge da
 literatura é consistente: quanto maior a distância entre quem conhece a
 necessidade e quem implementa, maior a dependência de artefatos persistentes,
 exatamente aquilo que a informalidade reduz.
-
 \subsection{Da entrega contínua ao requisito: a interface entre ERA e
 \textit{DevOps}}\label{subsec:devops}
-
 \textit{DevOps} não se reduz à aproximação entre desenvolvimento e operação. Do
 ponto de vista de requisitos, o que importa é a possibilidade de fechar um ciclo:
 requisito, \textit{backlog}, implementação, integração contínua, entrega,
@@ -324,7 +228,6 @@ monitoramento, \textit{feedback} e novo requisito. \cite{fitzgerald2017}
 descrevem esse arranjo sob a noção de \textit{continuous software engineering},
 articulando atividades contínuas de negócio, desenvolvimento e operação, entre
 as quais planejamento contínuo e entrega contínua.
-
 O ponto que exige cautela é o mecanismo. A existência de \textit{pipeline} de
 entrega não implica, por si só, retorno de informação ao processo de requisitos.
 Para que dados de produção influenciem decisões de escopo é preciso que sejam
@@ -336,7 +239,6 @@ implícitos de uso, agregados, apoiam decisões sobre requisitos. Trata-se de um
 agenda proposta por pesquisadores da área, com exemplos de aplicação; sua adoção
 sistemática na indústria, bem como o efeito líquido sobre a qualidade dos
 requisitos, permanece uma questão empírica em aberto.
-
 Há ainda uma implicação sobre requisitos não funcionais que merece registro.
 Monitoramento e observabilidade tornam mensuráveis, em produção, propriedades
 como desempenho, disponibilidade e confiabilidade. Isso cria a possibilidade de
@@ -346,10 +248,7 @@ intenções declaradas. Essa possibilidade convive, contudo, com o achado de
 requisitos de qualidade. A tensão não está resolvida na literatura, e o presente
 trabalho a assume como uma de suas questões centrais em vez de dissolvê-la em
 uma conclusão otimista.
-
-% =====================================================================
 \section{Trabalhos Relacionados}\label{sec:relacionados}
-
 Os trabalhos discutidos nesta seção foram selecionados por dois critérios:
 tratarem diretamente de práticas de requisitos em contextos ágeis e permitirem
 avaliar a força da evidência que apresentam. A organização adotada não é
@@ -358,9 +257,7 @@ distintas sustentam afirmações distintas. Um mapeamento sistemático informa o
 que a comunidade tem pesquisado; um estudo de caso informa o que ocorreu em um
 contexto específico; um survey informa o que profissionais declaram fazer.
 Tratá-los como equivalentes produziria uma falsa impressão de convergência.
-
 \subsection{Estudos secundários: o que a área mapeou}\label{subsec:secundarios}
-
 Quatro revisões delimitam o estado da pesquisa em Engenharia de Requisitos
 Ágil. \cite{inayat2015} conduziram revisão sistemática identificando práticas
 recorrentes e desafios associados, com destaque para a comunicação face a face
@@ -374,7 +271,6 @@ práticas de experiência do usuário. \cite{curcio2018}, por sua vez, partiram 
 mais de dois mil trabalhos e analisaram cento e quatro deles, com o objetivo
 declarado de mapear os temas pesquisados e identificar as dificuldades
 enfrentadas por praticantes.
-
 A comparação entre as quatro revisões revela um padrão e uma divergência. O
 padrão é a convergência quanto ao catálogo de práticas: histórias de usuário,
 priorização frequente, refinamento iterativo e proximidade com o cliente
@@ -386,10 +282,8 @@ revisões, mas do fato de estudos secundários herdarem as limitações dos estu
 primários que sintetizam: se a literatura primária relata predominantemente
 experiências bem-sucedidas, a síntese reproduz esse viés. Trata-se de uma
 limitação estrutural do método, e não de descuido dos autores.
-
 \subsection{Estudos primários sobre práticas e seus efeitos}
 \label{subsec:primarios}
-
 Os estudos primários permitem observar o que as revisões agregam.
 \cite{cao2008} e \cite{ramesh2010} analisam o mesmo conjunto de dados, coletado
 em dezesseis organizações, e por isso constituem um caso instrutivo: o primeiro
@@ -397,7 +291,6 @@ apresenta as práticas adotadas, o segundo apresenta os problemas que essas
 mesmas práticas geram, entre eles a negligência de requisitos não funcionais e
 a dificuldade de avaliar o impacto de mudanças. Ler apenas um dos dois produz
 uma visão incompleta do que os autores encontraram.
-
 \cite{bjarnason2011} investigaram uma organização de grande porte em transição
 para processos ágeis, com base em entrevistas com nove profissionais. O
 resultado é simétrico ao anterior: práticas ágeis reduziram lacunas de
@@ -411,7 +304,6 @@ de conhecimento compartilhado. A relação entre os dois estudos sugere que os
 problemas identificados em uma organização isolada reaparecem, de forma
 sistemática, quando a distância entre quem conhece a necessidade e quem
 implementa aumenta.
-
 No contexto brasileiro, \cite{epifanio2023} aplicaram questionário a vinte e
 cinco engenheiros de requisitos e encontraram uma prática de documentação mais
 persistente do que a retórica ágil sugere, com valorização simultânea de casos
@@ -419,7 +311,6 @@ de uso e histórias de usuário. O estudo mede prática declarada, e não práti
 observada, o que impede conclusões sobre a qualidade efetiva da documentação
 produzida. Ainda assim, oferece um contraponto empírico útil à tese de
 substituição integral dos formatos tradicionais.
-
 Distingue-se desses trabalhos o estudo de \cite{santos2018}, cujo objetivo não
 é descrever práticas existentes, mas avaliar um método proposto pelos próprios
 autores, o REACT, em duas iterações de um projeto real. A diferença de
@@ -427,9 +318,7 @@ propósito importa: estudos descritivos observam o que ocorre, ao passo que
 estudos de avaliação verificam se uma proposta funciona no contexto em que foi
 aplicada. O relato apresenta evidência de viabilidade e identifica ajustes
 necessários no método, sem estabelecer comparação com alternativas.
-
 \subsection{Estudos centrados em artefatos}\label{subsec:artefatos}
-
 Dois trabalhos deslocam a análise da prática para o artefato.
 \cite{lucassen2016} tratam a qualidade da história de usuário como problema
 mensurável, propondo critérios de avaliação e ferramenta de apoio. A
@@ -439,16 +328,13 @@ prolongado de oito projetos, com cinquenta e seis entrevistados, caracterizam o
 \textit{backlog} tal como ele se comporta na prática, isto é, como inventário
 de itens de trabalho em constante evolução, e não como especificação do
 produto.
-
 O contraste entre esses dois estudos e a definição normativa do
 \textit{framework Scrum} \cite{schwaber2020} sustenta um argumento central
 deste artigo. Prescrição e descrição respondem a perguntas diferentes, e boa
 parte das dificuldades relatadas na gestão de \textit{backlog} decorre de se
 exigir do artefato aquilo que a prescrição promete, mas que a prática não
 sustenta.
-
 \subsection{Requisitos em contextos de entrega contínua}\label{subsec:continuo}
-
 A articulação entre requisitos e operação é o ponto em que a literatura
 consultada se mostra menos consolidada. \cite{fitzgerald2017} propõem um quadro
 conceitual que organiza atividades contínuas de negócio, desenvolvimento e
@@ -456,7 +342,6 @@ operação, incluindo planejamento e entrega contínuos. \cite{maalej2016}
 formulam uma agenda de pesquisa em torno do uso de dados de utilização para
 apoiar decisões sobre requisitos. Ambos os trabalhos são propositivos: delimitam
 possibilidades e caminhos de investigação, sem medir efeitos.
-
 A evidência empírica mais direta sobre esse ponto provém de
 \cite{johanssen2019}, que entrevistaram vinte praticantes de dezessete empresas
 que aplicam engenharia de software contínua. Os autores relatam que registros
@@ -469,14 +354,11 @@ não se converte automaticamente em insumo para o processo de requisitos.
 \cite{behutiye2020} reforçam a preocupação por outro caminho, ao registrar que
 ambientes de desenvolvimento acelerado tendem a tratar requisitos de qualidade
 de forma insuficiente.
-
 \subsection{Síntese comparativa e posicionamento deste trabalho}
 \label{subsec:sintese}
-
 A Tabela~\ref{tab:comparativo} resume os estudos discutidos segundo método,
 contexto e principal limitação, permitindo comparar o alcance das afirmações
 que cada um sustenta.
-
 \begin{table}[!htb]
 \caption{Comparação dos trabalhos relacionados}
 \label{tab:comparativo}
@@ -528,7 +410,6 @@ Amostra por conveniência; dados autorrelatados \\
 \hline
 \end{tabular}
 \end{table}
-
 Três lacunas emergem dessa comparação. A primeira é a assimetria entre
 evidência descritiva e evidência de efeito: a literatura descreve bem quais
 práticas são adotadas, mas mede pouco o que elas produzem. A segunda é a
@@ -540,7 +421,6 @@ terceira, e mais relevante para este trabalho, é a escassez de evidência sobre
 o retorno de informação da operação para o processo de requisitos, sustentada
 sobretudo por trabalhos propositivos e por um número reduzido de estudos
 empíricos.
-
 Este artigo posiciona-se nessa terceira lacuna. A contribuição pretendida não é
 apresentar dados primários novos, o que estaria fora do alcance de um estudo
 bibliográfico, mas articular criticamente três conjuntos de literatura que
@@ -553,24 +433,18 @@ continuidade da informação ao longo do ciclo. Cabe registrar que essa hipótes
 é uma inferência a partir da comparação realizada, e não um resultado
 verificado empiricamente; sua avaliação depende da evidência reunida nas seções
 seguintes.
-
-% =====================================================================
 \section{Aplicação Prática}\label{sec:aplicacao}
-
 Esta seção examina o que a evidência empírica disponível permite afirmar sobre
 a aplicação das práticas discutidas. O critério de organização é o alcance de
 cada estudo, e não o tema tratado, porque a pergunta que interessa aqui não é
 apenas o que foi observado, mas o que cada observação autoriza concluir.
-
 \subsection{Critério de leitura das evidências}\label{subsec:criterio}
-
 Estudos empíricos em Engenharia de Software não são intercambiáveis. Um survey
 mede percepção declarada; um estudo de caso descreve um contexto; um
 experimento controlado estabelece relação causal dentro das condições em que
 foi executado. A Tabela~\ref{tab:evidencias} explicita esse alcance, para que
 as afirmações das subseções seguintes possam ser lidas com a calibragem
 adequada.
-
 \begin{table}[!htb]
 \caption{Alcance dos tipos de estudo empregados nos trabalhos analisados}
 \label{tab:evidencias}
@@ -609,10 +483,8 @@ Resultado auditável de forma independente \\
 \hline
 \end{tabular}
 \end{table}
-
 \subsection{Qualidade das histórias de usuário em uso real}
 \label{subsec:aplic-us}
-
 A avaliação conduzida por \cite{lucassen2016} oferece o dado mais concreto
 disponível sobre a qualidade de histórias de usuário produzidas fora de
 ambiente experimental. Os autores aplicaram a ferramenta AQUSA a 1.023
@@ -620,7 +492,6 @@ histórias provenientes de dezoito organizações e registraram que, em média,
 56\% das histórias apresentavam ao menos um defeito de qualidade detectado
 automaticamente, considerando critérios como boa formação, atomicidade e
 minimalidade.
-
 O alcance desse resultado precisa ser delimitado com cuidado, e os próprios
 autores o fazem. A ferramenta não atinge cobertura completa na detecção, o que
 significa que o número observado depende do que o instrumento consegue
@@ -629,16 +500,13 @@ artigo: o estudo demonstra que defeitos de forma são frequentes, mas não
 demonstra que esses defeitos produzam falhas no produto final. A ausência dessa
 ligação é significativa, pois é justamente ela que sustentaria a recomendação
 prática de investir em revisão sistemática de histórias.
-
 Ainda assim, o dado contradiz uma expectativa comum. Se o formato da história
 de usuário fosse suficiente para garantir requisitos bem formulados, a taxa de
 defeitos em organizações que o adotam não deveria ser dessa ordem. O resultado
 reforça a interpretação de que a história de usuário é um dispositivo de
 comunicação cuja qualidade depende de disciplina externa ao formato.
-
 \subsection{Documentação de requisitos como prática declarada}
 \label{subsec:aplic-doc}
-
 O survey de \cite{epifanio2023} permite observar o que profissionais brasileiros
 relatam sobre a documentação de requisitos em suas organizações. Entre os vinte
 e cinco respondentes, 76\% relataram ter enfrentado ausência de requisitos
@@ -647,7 +515,6 @@ considerados essenciais na documentação, ainda que implementados no sistema, e
 ou evolução. Metade dos participantes indicou dificuldade de compreensão do
 modelo de documentação adotado no projeto, e 84\% consideraram a documentação
 um desafio relevante no desenvolvimento.
-
 Dois cuidados de leitura são necessários. O primeiro é que o instrumento mede
 percepção, e não a documentação em si: nenhum artefato foi inspecionado pelos
 pesquisadores. O segundo é o tamanho da amostra, que impede projeção para a
@@ -656,9 +523,7 @@ explicitamente. O que o estudo sustenta é mais modesto e ainda assim relevante:
 em um conjunto de organizações que adotam predominantemente métodos ágeis, a
 documentação continua sendo produzida, continua sendo considerada necessária e
 continua apresentando problemas reconhecidos por quem a utiliza.
-
 \subsection{Aplicação de um método ágil de requisitos}\label{subsec:aplic-metodo}
-
 O estudo de \cite{santos2018} documenta a aplicação do método REACT em duas
 iterações de um projeto real, com equipe de cinco participantes, avaliada por
 análise SWOT segundo critérios de eficiência, simplicidade, utilidade,
@@ -666,7 +531,6 @@ aplicabilidade, confiabilidade e colaboração. Entre os resultados, a equipe
 identificou como pontos fortes os artefatos orientados ao usuário, como
 personas e jornadas, e apontou como fraqueza o custo de concentrar a cerimônia
 de inspeção em um único momento da iteração.
-
 O achado mais informativo, contudo, é negativo. Os critérios INVEST, aplicáveis
 sem dificuldade às histórias, mostraram-se conflituosos quando aplicados às
 metas de persona, cuja natureza é deliberadamente abrangente. A constatação
@@ -674,16 +538,13 @@ levou os autores a flexibilizar o método, permitindo que a equipe escolha os
 critérios de inspeção conforme o nível do requisito. Esse resultado é
 particularmente útil porque contraria a expectativa dos proponentes, o que
 reduz a chance de refletir apenas viés de confirmação.
-
 O estudo demonstra viabilidade de aplicação e identifica ajustes necessários.
 Não demonstra eficácia comparativa, pois não houve grupo de comparação, nem
 generalização, dado tratar-se de uma equipe em ambiente universitário. A
 avaliação conduzida pelos próprios proponentes do método é uma limitação
 metodológica reconhecida, e o registro de um resultado desfavorável à proposta
 original atenua, sem eliminar, essa preocupação.
-
 \subsection{Gestão de \textit{backlog} em operação}\label{subsec:aplic-backlog}
-
 A caracterização mais densa do \textit{backlog} em uso provém de
 \cite{sedano2019}, a partir do acompanhamento prolongado de oito projetos, com
 cinquenta e seis entrevistados. O estudo descreve o \textit{backlog} como
@@ -691,7 +552,6 @@ inventário de itens de trabalho em constante evolução, e não como especifica
 do produto. Por ser um estudo de teoria fundamentada conduzido em uma única
 empresa, o resultado é conceitualmente denso e estatisticamente limitado: ele
 descreve bem o fenômeno, sem indicar sua distribuição na população de projetos.
-
 \cite{bjarnason2011} complementam essa descrição pelo lado dos efeitos. As
 práticas ágeis adotadas na organização estudada reduziram lacunas de
 comunicação e excesso de escopo, mas exigiram equilíbrio entre agilidade e
@@ -701,10 +561,8 @@ compartilhado. A convergência entre os três trabalhos sugere que os problemas
 de \textit{backlog} não decorrem de má execução de uma técnica, mas da tentativa
 de sustentar, em um artefato dinâmico e enxuto, a memória de decisões que a
 organização precisa preservar.
-
 \subsection{Requisitos no ciclo contínuo: o que a experimentação revela}
 \label{subsec:aplic-continuo}
-
 O caso mais desenvolvido de retorno de informação da operação para as decisões
 de produto é o da experimentação controlada em serviços \textit{online}.
 \cite{kohavi2009} descrevem o método e as condições de validade de experimentos
@@ -712,7 +570,6 @@ controlados na web, nos quais alterações são expostas a amostras de usuários
 reais e avaliadas por métricas definidas previamente. Trata-se do desenho que
 permite estabelecer causalidade entre alteração e efeito observado, e não apenas
 correlação.
-
 O resultado agregado dessa prática tem implicação direta sobre a Engenharia de
 Requisitos. Em relato sobre a plataforma de experimentação da Microsoft,
 \cite{kohavi2015} registra que aproximadamente um terço das ideias avaliadas
@@ -723,7 +580,6 @@ contextos semelhantes, a consequência é desconfortável para a formulação
 tradicional do problema de requisitos: elicitar corretamente uma necessidade e
 implementá-la com qualidade não garante que o resultado gere o valor esperado.
 O requisito aproxima-se, nesse arranjo, de uma hipótese a ser testada.
-
 A força dessa evidência deve ser ponderada. Os dados são autorrelatados por uma
 equipe interna, sem auditoria independente, e provêm de produtos de larga escala
 com tráfego suficiente para significância estatística. Sistemas embarcados,
@@ -732,7 +588,6 @@ dispõem das mesmas condições de medição, de modo que a extrapolação diret
 sustentável. O que o dado sustenta com segurança é a existência documentada de
 uma lacuna entre intenção de valor e valor observado, em um contexto no qual
 essa lacuna pode ser medida.
-
 Resta verificar se esse retorno alcança o processo de requisitos nas
 organizações em geral. A evidência disponível sugere que não de forma
 sistemática. \cite{johanssen2019}, a partir de entrevistas com vinte
@@ -741,9 +596,7 @@ recomendam ampliar o uso do \textit{feedback} de usuário na validação de
 requisitos e estabelecer pontos de referência que vinculem cada \textit{feedback}
 ao requisito correspondente. Recomendações desse tipo descrevem, por implicação,
 o que ainda não é prática consolidada.
-
 \subsection{Síntese das evidências}\label{subsec:aplic-sintese}
-
 O conjunto examinado sustenta três afirmações com razoável segurança. Primeiro,
 práticas ágeis de requisitos são efetivamente aplicadas e produzem benefícios
 percebidos em comunicação e adaptação, acompanhados de efeitos colaterais
@@ -753,7 +606,6 @@ nível da história individual quanto no nível do \textit{backlog}. Terceiro, o
 ciclo de retorno da operação para os requisitos é tecnicamente viável e,
 onde foi medido, revela que boa parte das funcionalidades desenvolvidas não
 produz o efeito pretendido.
-
 Duas afirmações, ao contrário, não se sustentam com a evidência reunida. Não é
 possível afirmar que a adoção dessas práticas melhore a qualidade dos requisitos
 em comparação com abordagens tradicionais, pois os estudos disponíveis são
@@ -761,26 +613,20 @@ majoritariamente descritivos e não comparativos. Tampouco é possível afirmar 
 a instrumentação de monitoramento e entrega contínua conduza, por si só, a
 melhores decisões de escopo, uma vez que a evidência mais direta sobre esse ponto
 consiste em recomendações para que essa ligação seja construída.
-
-% =====================================================================
 \section{Ferramentas}\label{sec:ferramentas}
-
 A análise de ferramentas em trabalhos acadêmicos envelhece rapidamente, porque
 funcionalidades específicas mudam a cada versão. Por essa razão, esta seção
 concentra-se em dois aspectos mais estáveis: a função que cada ferramenta
 desempenha no ciclo de requisitos e o modelo de licenciamento sob o qual é
 distribuída. Comparações de funcionalidades pontuais são evitadas
 deliberadamente, pois perderiam validade antes da própria publicação.
-
 \subsection{O que uma ferramenta resolve e o que não resolve}
 \label{subsec:ferr-limites}
-
 Ferramenta não é método. A distinção parece evidente quando enunciada, mas é
 frequentemente violada na prática, quando a adoção de um sistema de
 acompanhamento de tarefas é apresentada como adoção de um processo ágil. O
 registro de itens em um quadro não produz priorização, assim como um campo de
 rastreabilidade não produz rastreabilidade.
-
 A evidência discutida na Seção~\ref{sec:aplicacao} sustenta essa separação. Os
 problemas de \textit{backlog} descritos por \cite{sedano2019} decorrem da
 natureza do artefato e das decisões da equipe, e não da ausência de recursos no
@@ -791,19 +637,15 @@ e cinco participantes relataram utilizar ferramentas específicas para
 documentação, e ainda assim os problemas de documentação relatados permaneceram
 expressivos, o que indica que a disponibilidade de ferramental não é condição
 suficiente para qualidade de requisitos.
-
 Há, contudo, um efeito real e verificável do ferramental: ele determina o que
 fica registrado. Decisões tomadas fora da ferramenta tendem a desaparecer do
 histórico do projeto. Nesse sentido, a escolha da ferramenta é menos uma decisão
 técnica sobre recursos e mais uma decisão sobre qual parcela do raciocínio da
 equipe será preservada.
-
 \subsection{Funções no ciclo de requisitos}\label{subsec:ferr-funcoes}
-
 As ferramentas usualmente associadas à Engenharia de Requisitos Ágil cumprem
 funções distintas, e a confusão entre elas é uma fonte de expectativas
 frustradas. Quatro funções podem ser separadas.
-
 A primeira é o registro e a ordenação de itens de trabalho, papel desempenhado
 por sistemas de acompanhamento de tarefas e quadros visuais. A segunda é a
 vinculação entre requisito, implementação e verificação, que depende de
@@ -813,7 +655,6 @@ implantação, executada por servidores de integração contínua e pelos mecani
 de \textit{pipeline} das plataformas de repositório. A quarta é a coleta de
 informação sobre o software em operação, que envolve monitoramento,
 instrumentação e canais de \textit{feedback} de usuários.
-
 Nenhuma ferramenta isolada cobre bem as quatro funções. Plataformas integradas
 reduzem o custo de ligação entre a primeira e a terceira, mas a quarta função
 permanece, na maioria dos arranjos, em sistemas separados, cuja informação
@@ -821,9 +662,7 @@ retorna ao \textit{backlog} por decisão humana. Essa descontinuidade é a
 tradução, em termos de ferramental, da lacuna identificada por
 \cite{johanssen2019} quanto à falta de pontos de referência entre
 \textit{feedback} e requisitos.
-
 \subsection{Modelos de licenciamento}\label{subsec:ferr-licenca}
-
 A classificação entre software livre e software proprietário deve ser feita pela
 licença de distribuição, e não pelo preço de acesso. A confusão entre
 \textit{gratuito} e \textit{livre} é frequente: o primeiro termo diz respeito ao
@@ -831,7 +670,6 @@ custo de uso, e o segundo, aos direitos de executar, estudar, modificar e
 redistribuir o programa. Diversas plataformas comerciais oferecem camadas
 gratuitas com limitação de usuários ou de recursos, o que não altera sua
 natureza proprietária.
-
 O caso do GitLab ilustra por que a verificação precisa ser feita na
 documentação oficial. Segundo a documentação do próprio projeto, a
 \textit{Community Edition} é licenciada sob os termos da licença MIT, enquanto a
@@ -840,13 +678,11 @@ adicionais \cite{gitlabLicensing}. Trata-se do modelo conhecido como
 \textit{open core}: o mesmo nome comercial abriga dois regimes jurídicos
 distintos, e afirmar simplesmente que a ferramenta é livre ou proprietária seria
 impreciso nos dois sentidos.
-
 A Tabela~\ref{tab:ferramentas} apresenta a classificação das ferramentas
 consideradas. As licenças das ferramentas livres foram verificadas na
 documentação oficial de cada projeto; as demais são distribuídas comercialmente,
 sem publicação do código-fonte sob licença que permita modificação e
 redistribuição.
-
 \begin{table}[!htb]
 \caption{Ferramentas por função predominante e modelo de licenciamento}
 \label{tab:ferramentas}
@@ -885,7 +721,6 @@ Proprietária, com camada de uso gratuito \\
 \hline
 \end{tabular}
 \end{table}
-
 O modelo de licenciamento tem consequência prática para a Engenharia de
 Requisitos, e não apenas para o orçamento. O histórico de requisitos de um
 projeto, incluindo discussões, mudanças de escopo e justificativas de decisão,
@@ -894,22 +729,18 @@ executado fora do serviço do fornecedor, a continuidade desse histórico depend
 das condições contratuais e da qualidade dos mecanismos de exportação. Trata-se
 de um risco de dependência que raramente é discutido no momento da escolha, mas
 que se manifesta em migrações e auditorias.
-
 Um segundo aspecto é o custo de licenciamento como barreira ao ensino. No estudo
 de \cite{epifanio2023}, participantes recomendaram que práticas de documentação
 sejam ensinadas com apoio de ferramentas, reconhecendo simultaneamente que o
 custo de licenças limita essa adoção em universidades. Ferramentas livres
 oferecem uma saída para essa restrição, o que constitui um argumento pedagógico
 independente da comparação de recursos.
-
 \subsection{Rastreabilidade: o limite da automação}\label{subsec:ferr-rastreio}
-
 A rastreabilidade é o ponto em que a diferença entre ferramentas e método fica
 mais visível. Vincular um \textit{commit} a um item de trabalho e este à
 execução de um \textit{pipeline} é uma operação barata, sustentada por
 identificadores e disponível em praticamente todas as plataformas integradas.
 Essa é a rastreabilidade horizontal, entre artefatos técnicos.
-
 A rastreabilidade que a Engenharia de Requisitos exige é outra: ligar o item
 implementado à necessidade que o originou e à justificativa da decisão de
 priorizá-lo. Essa ligação não é automatizável pelos mesmos mecanismos, porque a
@@ -918,15 +749,12 @@ contextos que precisam ser deliberadamente registrados. É por isso que o
 problema descrito por \cite{sedano2019}, no qual a decomposição de itens rompe o
 vínculo com a necessidade original, não é resolvido por nenhuma funcionalidade
 existente nas ferramentas analisadas.
-
 Em domínios regulados, nos quais a demonstração de conformidade exige
 rastreabilidade documentada, essa limitação assume importância maior e explica a
 permanência de ferramentas dedicadas à gestão de requisitos em setores como
 saúde, aeronáutica e automotivo, ainda que o desenvolvimento seja conduzido de
 forma iterativa.
-
 \subsection{Critérios de escolha}\label{subsec:ferr-criterios}
-
 A pergunta sobre qual ferramenta é melhor não admite resposta geral, pois
 depende de restrições que variam por contexto. A formulação mais útil substitui
 essa pergunta por um conjunto de critérios: qual grau de rastreabilidade o
@@ -935,17 +763,13 @@ tempo; qual é o custo de saída, considerando exportação e migração de dado
 qual integração com integração e entrega contínuas é necessária; e se a
 organização tem capacidade de operar a própria infraestrutura, condição que
 torna viável o uso de ferramentas livres autogeridas.
-
 Esses critérios deslocam a decisão do plano das funcionalidades para o plano das
 consequências. Uma equipe pequena, sem exigência regulatória e sem equipe de
 infraestrutura, tende a se beneficiar de plataformas geridas pelo fornecedor.
 Uma organização com requisitos de auditoria, restrições de dados ou horizonte
 longo de manutenção tem razões objetivas para considerar alternativas livres,
 mesmo quando a comparação de recursos favorece a opção comercial.
-
-% =====================================================================
 \section{Vantagens e Desvantagens}\label{sec:vantagens}
-
 Listas paralelas de vantagens e desvantagens são pouco informativas, porque
 sugerem que os dois conjuntos são independentes e que uma organização poderia
 adotar os benefícios sem incorrer nos custos. A evidência examinada indica o
@@ -954,19 +778,15 @@ desafios foram extraídos do mesmo conjunto de dados, e vários desafios são
 consequência direta das práticas que produzem os benefícios. O mesmo padrão
 aparece em \cite{bjarnason2011}, cujo título já indica que benefícios e efeitos
 colaterais foram observados conjuntamente.
-
 Por essa razão, esta seção organiza a discussão em compensações. Cada uma
 apresenta o ganho relatado, a evidência que o sustenta, o custo associado e a
 condição em que o ganho tende a se realizar.
-
 \subsection{Comunicação direta e dependência de disponibilidade}
 \label{subsec:tradeoff-comunicacao}
-
 A comunicação face a face aparece como prática recorrente em
 \cite{cao2008} e é associada à redução de ambiguidade e ao encurtamento do
 ciclo entre dúvida e resposta. \cite{bjarnason2011} observaram redução de
 lacunas de comunicação após a adoção de práticas ágeis na organização estudada.
-
 O custo correspondente é a dependência da presença. \cite{ramesh2010} registram
 a disponibilidade do cliente como desafio associado ao mesmo arranjo, e
 \cite{kasauli2021} mostram que, em sistemas de grande porte, a manutenção de
@@ -974,58 +794,46 @@ conhecimento compartilhado torna-se um problema em si. O mecanismo é
 compreensível: substituir registro por conversa funciona enquanto os
 participantes da conversa permanecem acessíveis e enquanto o número de pessoas
 que precisa da informação é pequeno.
-
 A condição de realização do ganho é, portanto, a proximidade. Equipes reduzidas,
 com acesso efetivo a quem decide, tendem a obtê-lo; equipes distribuídas,
 numerosas ou com alta rotatividade tendem a pagar o custo sem receber o
 benefício integralmente.
-
 \subsection{Documentação enxuta e memória organizacional}
 \label{subsec:tradeoff-documentacao}
-
 A redução do volume documental diminui esforço improdutivo, sobretudo quando os
 requisitos mudam antes de serem implementados. \cite{bjarnason2011} relatam
 redução de esforço desperdiçado quando o detalhamento passou a ocorrer próximo
 à implementação.
-
 O custo aparece adiante no tempo. No survey de \cite{epifanio2023}, 76\% dos
 respondentes relataram ausência de requisitos considerados essenciais na
 documentação, embora implementados no sistema, o que significa que o sistema
 passou a conter decisões cujo registro não existe. \cite{sedano2019} descrevem
 mecanismo compatível: a decomposição sucessiva de itens tende a romper o vínculo
 entre o que foi entregue e a necessidade que o originou.
-
 O ganho é imediato e o custo é diferido, o que dificulta sua percepção. A
 condição relevante aqui é o horizonte de manutenção do sistema e a estabilidade
 da equipe: quanto mais longo o primeiro e menor a segunda, maior a probabilidade
 de que a economia documental se converta em custo de reconstrução de contexto.
-
 \subsection{Detalhamento gradual e previsibilidade}
 \label{subsec:tradeoff-detalhamento}
-
 O detalhamento gradual dos requisitos, prática identificada tanto por
 \cite{cao2008} quanto no método analisado por \cite{santos2018}, evita
 investimento em especificações que serão descartadas. Trata-se de resposta
 racional à volatilidade.
-
 Em contrapartida, \cite{ramesh2010} identificam dificuldade de avaliar o impacto
 de mudanças e de sustentar planejamento de longo prazo. Quando o detalhe existe
 apenas para o horizonte imediato, estimativas de escopo agregado tornam-se menos
 confiáveis, o que afeta compromissos contratuais e coordenação entre equipes
 dependentes.
-
 A condição favorável é a autonomia de escopo. Onde a organização pode ajustar o
 que será entregue, o detalhamento tardio é vantajoso; onde o escopo é fixado
 externamente, por contrato ou por dependência de terceiros, a mesma prática
 transfere risco para o momento em que a correção é mais cara.
-
 \subsection{Repriorização frequente e estabilidade}
 \label{subsec:tradeoff-priorizacao}
-
 A repriorização frequente permite responder a mudanças de mercado e realocar
 esforço para o que é considerado mais valioso. É a prática que \cite{cao2008}
 denominam priorização extrema.
-
 O custo é duplo. O primeiro é a instabilidade: \cite{bjarnason2011} descrevem a
 necessidade de equilibrar agilidade e estabilidade como desafio introduzido
 pelas próprias práticas ágeis. O segundo é seletivo e mais silencioso.
@@ -1035,38 +843,30 @@ de desenvolvimento acelerado tendem a tratar requisitos de qualidade de forma
 insuficiente. A explicação plausível é que requisitos de qualidade raramente
 competem bem em uma ordenação por valor percebido de curto prazo, pois seu
 efeito é difuso e sua ausência só se manifesta sob condições específicas.
-
 A condição de realização do ganho envolve a existência de critérios explícitos
 de priorização que contemplem atributos de qualidade, e não apenas
 funcionalidade percebida.
-
 \subsection{Formato leve e qualidade do requisito individual}
 \label{subsec:tradeoff-formato}
-
 Histórias de usuário reduzem a barreira de participação de interessados não
 técnicos e são baratas de escrever e descartar \cite{cohn2004}. Esse é o ganho
 mais frequentemente atribuído ao formato.
-
 A avaliação de \cite{lucassen2016} delimita o custo: em 1.023 histórias de
 dezoito organizações, 56\% apresentaram ao menos um defeito de qualidade
 detectado automaticamente. A facilidade de escrita não produz, por si, requisito
 bem formulado, e a informalidade reduz a probabilidade de que problemas de
 formulação sejam percebidos antes da implementação.
-
 A condição relevante é a existência de disciplina de verificação. O ganho do
 formato leve é preservado quando acompanhado de critérios explícitos de
 qualidade, e reduzido quando a leveza é tratada como dispensa de revisão.
-
 \subsection{\textit{Feedback} contínuo e custo organizacional}
 \label{subsec:tradeoff-feedback}
-
 A entrega contínua torna possível observar o comportamento do software em uso e
 utilizar essa observação para decidir o que desenvolver
 \cite{fitzgerald2017, maalej2016}. Onde essa capacidade existe, o ganho é
 substantivo: \cite{kohavi2015} relata que parcela expressiva das ideias avaliadas
 não produz o efeito pretendido, informação que só se torna disponível por meio
 de medição.
-
 Os custos são de três ordens. O primeiro é técnico, pois medir com validade
 exige instrumentação, volume de uso e disciplina estatística \cite{kohavi2009}.
 O segundo é organizacional: \cite{johanssen2019} indicam que a ligação entre
@@ -1074,16 +874,12 @@ O segundo é organizacional: \cite{johanssen2019} indicam que a ligação entre
 que consome esforço de pessoas com autoridade de priorização. O terceiro é
 cultural, pois medir sistematicamente implica aceitar que decisões anteriores
 sejam contrariadas por dados.
-
 A condição de realização é bastante restritiva. Produtos com base de usuários
 reduzida, sistemas embarcados e software sujeito a restrições regulatórias de
 coleta de dados não dispõem das mesmas possibilidades de medição, de modo que o
 benefício não é universalmente acessível.
-
 \subsection{Síntese das compensações}\label{subsec:tradeoff-sintese}
-
 A Tabela~\ref{tab:tradeoffs} resume as compensações discutidas.
-
 \begin{table}[!htb]
 \caption{Compensações entre ganhos relatados e custos associados}
 \label{tab:tradeoffs}
@@ -1119,10 +915,8 @@ priorização envolvida \\
 \hline
 \end{tabular}
 \end{table}
-
 \subsection{O que a comparação com abordagens tradicionais permite dizer}
 \label{subsec:tradeoff-comparacao}
-
 Seria tentador concluir que os custos identificados favorecem as abordagens
 tradicionais. A evidência não sustenta essa inversão. \cite{bjarnason2012}
 documentam, em estudo de caso em organização de grande porte, causas e efeitos
@@ -1130,7 +924,6 @@ do excesso de escopo em desenvolvimento conduzido de forma planejada, entre eles
 atrasos e problemas de qualidade. Especificação antecipada e extensa também
 falha, e falha por mecanismos próprios, como o compromisso com escopo definido
 antes que o conhecimento necessário estivesse disponível.
-
 A conclusão defensável é mais modesta e mais útil. Os dois conjuntos de práticas
 apresentam modos de falha distintos: as abordagens ágeis tendem a falhar por
 perda de memória e por negligência de atributos difusos; as abordagens
@@ -1138,7 +931,6 @@ tradicionais tendem a falhar por compromisso prematuro e por rigidez diante de
 informação nova. A escolha entre elas, ou a combinação de elementos de ambas,
 deveria ser orientada pelo modo de falha que o contexto torna mais custoso, e
 não por preferência metodológica.
-
 Cabe registrar a limitação que atravessa toda esta seção. Os estudos disponíveis
 são majoritariamente descritivos e baseados em relatos de participantes, o que
 significa que os ganhos e custos aqui discutidos correspondem, em sua maior
@@ -1146,10 +938,7 @@ parte, a efeitos percebidos e não a efeitos medidos em desenho comparativo. A
 ausência de estudos comparativos controlados na literatura examinada impede
 quantificar essas compensações, e essa ausência é, em si, um resultado relevante
 para a área.
-
-% =====================================================================
 \section{Desafios e Tendências}\label{sec:desafios}
-
 Seções sobre tendências tendem a confundir novidade com relevância. Para evitar
 esse problema, adota-se aqui um critério explícito de maturidade da evidência.
 Um tema é classificado como \textit{proposta de pesquisa} quando existe
@@ -1158,9 +947,7 @@ formulação conceitual e agenda, sem avaliação sistemática; como
 empírica, ainda que limitada; e como \textit{prática estabelecida} quando há
 registro consistente de adoção industrial com efeitos observados. A classificação
 não julga a importância do tema, apenas o que se pode afirmar sobre ele.
-
 \subsection{Desafios persistentes}\label{subsec:desafios-persistentes}
-
 O primeiro achado desta análise é que os principais desafios da área não são
 recentes. \cite{ramesh2010} identificaram, a partir de dados coletados em
 dezesseis organizações, a negligência de requisitos não funcionais, a
@@ -1171,7 +958,6 @@ grande porte, dificuldades de construção e manutenção de conhecimento
 compartilhado. Em 2023, no contexto brasileiro, \cite{epifanio2023} encontraram
 relatos de ausência de requisitos essenciais na documentação e de dificuldade de
 compreensão dos artefatos produzidos.
-
 A recorrência ao longo de quinze anos, em contextos organizacionais e nacionais
 distintos, sugere que se trata de problemas estruturais, e não de dificuldades
 transitórias de adoção. Essa interpretação tem consequência prática: se os
@@ -1180,7 +966,6 @@ Seção~\ref{sec:vantagens}, então esperar que sejam resolvidos por maturidade
 crescente das equipes ou por ferramentas mais capazes é uma expectativa
 infundada. O que se pode esperar é gestão consciente dos custos, não sua
 eliminação.
-
 Quatro desafios se destacam pela persistência. O primeiro é a preservação da
 memória de requisitos, isto é, do vínculo entre o que foi construído e a
 necessidade que o originou \cite{sedano2019}. O segundo é o tratamento de
@@ -1190,10 +975,8 @@ substituição de registro por comunicação direta deixa de funcionar
 \cite{kasauli2021}. O quarto é a distância entre a documentação prescrita pelos
 métodos e a efetivamente praticada, que o survey de \cite{epifanio2023} torna
 visível.
-
 \subsection{Engenharia de Requisitos orientada a dados}
 \label{subsec:tend-dados}
-
 A utilização de dados de uso para apoiar decisões sobre requisitos é a tendência
 mais consolidada entre as examinadas, e ainda assim sua maturidade é desigual.
 Como agenda de pesquisa, está bem formulada \cite{maalej2016}. Como prática
@@ -1204,16 +987,13 @@ porém, a evidência disponível indica adoção parcial: \cite{johanssen2019}
 recomendam justamente que a ligação entre \textit{feedback} e requisitos seja
 construída, o que pressupõe que ela ainda não é rotina nas organizações
 estudadas.
-
 A leitura conjunta dessas três fontes sugere uma tendência real, mas com
 distribuição desigual. Organizações com produtos de larga escala e capacidade de
 instrumentação tendem a incorporá-la; organizações sem essas condições tendem a
 permanecer com formas indiretas de \textit{feedback}, cuja eficácia é menos
 documentada.
-
 \subsection{Processamento de linguagem natural e modelos de linguagem}
 \label{subsec:tend-pln}
-
 A aplicação de técnicas de processamento de linguagem natural à Engenharia de
 Requisitos não é novidade. O mapeamento sistemático de \cite{zhao2021} documenta
 um campo de pesquisa consolidado, com aplicações que vão da classificação de
@@ -1221,7 +1001,6 @@ requisitos à detecção de ambiguidade. A ferramenta avaliada por
 \cite{lucassen2016} é um exemplo concreto desse estágio: implementação submetida
 a avaliação empírica, com resultados úteis e limitações declaradas quanto à
 cobertura da detecção.
-
 A introdução de modelos de linguagem de grande porte renovou as expectativas
 sobre esse campo, e é precisamente sobre essa renovação que convém aplicar
 ceticismo metodológico. \cite{norheim2024} revisam a aplicação desses modelos a
@@ -1232,7 +1011,6 @@ identificando grupos de desafios comuns às diferentes tarefas. A observação �
 relevante porque separa duas coisas frequentemente confundidas: o aumento da
 capacidade técnica das ferramentas e a demonstração de que essa capacidade
 melhora o resultado do processo de requisitos.
-
 Há ainda uma consideração específica do domínio que merece registro, embora
 constitua inferência derivada da análise e não achado empírico. O risco
 característico de requisitos mal formulados é a ambiguidade que passa
@@ -1242,10 +1020,8 @@ reduzir a probabilidade de que ambiguidades sejam percebidas na revisão, a
 adoção dessas ferramentas pode deslocar o problema em vez de resolvê-lo. Trata-se
 de hipótese que a literatura examinada não testa, e que se apresenta aqui como
 questão de pesquisa, não como conclusão.
-
 \subsection{O que ainda não se sustenta como tendência}
 \label{subsec:tend-limites}
-
 Duas afirmações recorrentes não encontram sustentação na literatura examinada. A
 primeira é a de que a automação poderia substituir a decisão de priorização.
 Priorizar envolve arbitrar entre interesses de partes distintas, atividade
@@ -1256,12 +1032,9 @@ comportamento observado no produto existente, e não necessidades de quem não o
 utiliza, nem intenções que o produto atual impede de manifestar. Essa limitação
 é estrutural, e não uma insuficiência técnica a ser superada com mais
 instrumentação.
-
 \subsection{Síntese e agenda de pesquisa}\label{subsec:tend-agenda}
-
 A Tabela~\ref{tab:maturidade} classifica os temas discutidos segundo a
 maturidade da evidência disponível.
-
 \begin{table}[!htb]
 \caption{Maturidade da evidência por tema}
 \label{tab:maturidade}
@@ -1295,7 +1068,6 @@ Requisitos de qualidade em entrega acelerada & Desafio documentado &
 \hline
 \end{tabular}
 \end{table}
-
 Da análise conduzida neste artigo derivam quatro questões de pesquisa que a
 literatura examinada não responde. A primeira diz respeito à comparação: sob
 quais condições práticas ágeis de requisitos produzem resultados diferentes de
@@ -1307,17 +1079,11 @@ quais práticas preservam o vínculo entre item entregue e necessidade original 
 custo aceitável em equipes com rotatividade. A quarta refere-se aos requisitos
 de qualidade: quais mecanismos de priorização evitam que atributos de efeito
 difuso sejam sistematicamente preteridos.
-
 Essas questões compartilham uma característica: todas exigem medição, e não
 apenas descrição. A predominância de estudos descritivos, observada ao longo
 deste trabalho, é simultaneamente a principal limitação da literatura
 disponível e a indicação mais clara de onde o esforço de pesquisa é necessário.
-
-% =====================================================================
 \section{Considerações Finais e Lições Aprendidas}\label{sec:consideracoes}
-% A DESENVOLVER (produção coletiva, etapa final).
-
 \bibliographystyle{sbc}
 \bibliography{bibliografia}
-
 \end{document}
